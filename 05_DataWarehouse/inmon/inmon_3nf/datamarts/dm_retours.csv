@@ -1,0 +1,98 @@
+retour_id,commande_id,produit_id,date_retour,raison_id,montant_retour,libelle_raison,categorie,imputable_vendeur,product_name,categorie_id,marque_id,prix_catalogue,nom_categorie,sous_categorie
+1,2468,201,2023-03-30,1,78.89,Customer changed mind,Client,False,"Panasonic TV 55"" 4K",39,42,1351.28,TV & Vidéo,Téléviseurs
+2,5868,881,2023-06-11,2,406.09,Wrong item,Logistique,True,Box Set: PK226,33,9,11.03,Films & Séries,Coffrets
+3,7229,174,2024-03-02,3,328.8,Defective product,Qualité,True,Sony TV Box WG800,12,14,2638.29,TV & Vidéo,Streaming & Box TV
+4,4280,831,2023-10-30,1,269.06,Customer changed mind,Client,False,Fujifilm Camera AX375 24MP,4,7,410.69,Photo & Caméra,Appareils photo
+5,3940,154,2023-06-07,4,206.24,Not as described,Qualité,True,JBL Headphones OJ446 BT 5.2,22,12,409.04,Audio,Casques
+6,4032,571,2023-09-26,1,363.02,Customer changed mind,Client,False,Philips Kitchen Tool MD547,5,5,686.76,Maison & Cuisine,Cuisine
+7,9730,216,2023-12-04,4,228.04,Not as described,Qualité,True,GoPro Tripod UI221,8,27,2526.7,Photo & Caméra,Accessoires photo
+9,6367,625,2023-06-05,4,60.98,Not as described,Qualité,True,Logitech SSD 1024GB,24,20,1430.66,Informatique,Stockage
+10,338,971,2023-12-29,3,72.02,Defective product,Qualité,True,Bose Headphones WL684 ANC,22,48,1178.12,Audio,Casques
+11,5997,660,2023-07-25,5,296.0,Damaged during transport,Logistique,True,Google Smartphone CH542 402GB,35,41,434.02,Téléphonie,Smartphones
+12,4770,521,2023-05-18,3,287.84,Defective product,Qualité,True,Home Accessory LP480,48,13,368.08,Maison & Cuisine,Accessoires maison
+13,3175,348,2023-11-26,4,125.87,Not as described,Qualité,True,School Supply TH210,14,33,8.0,Papeterie,Fournitures scolaires
+14,8236,10,2023-04-29,3,374.98,Defective product,Qualité,True,Blu-ray: NX224,10,9,69.88,Films & Séries,Blu-ray
+16,7849,341,2023-01-08,5,250.81,Damaged during transport,Logistique,True,Bosch Appliance KY306,46,13,751.53,Maison & Cuisine,Petit électroménager
+17,9906,124,2023-03-22,1,41.31,Customer changed mind,Client,False,Sony Hi-Fi System UO384,19,14,234.91,Audio,Hi-Fi
+18,2988,760,2023-02-13,2,80.65,Wrong item,Logistique,True,Agenda FK703 2025,20,33,2.07,Papeterie,Agendas
+19,127,921,2024-01-16,2,38.75,Wrong item,Logistique,True,Philips Cleaning UZ454,18,5,376.27,Maison & Cuisine,Entretien
+20,3402,316,2023-11-27,4,188.36,Not as described,Qualité,True,Vinyl: JR558,6,25,43.54,Musique,Vinyles
+21,8508,877,2023-03-05,2,147.69,Wrong item,Logistique,True,School Supply BM437,14,15,30.68,Papeterie,Fournitures scolaires
+22,609,762,2023-08-30,3,341.95,Defective product,Qualité,True,Pen Bic YK610,15,6,21.18,Papeterie,Stylos
+23,6245,694,2023-07-27,5,463.97,Damaged during transport,Logistique,True,Anker Refurbished Phone EG437 390GB,25,29,433.12,Téléphonie,Téléphones reconditionnés
+24,4931,713,2023-04-10,5,162.97,Damaged during transport,Logistique,True,Blu-ray: QS487,10,9,41.87,Films & Séries,Blu-ray
+25,533,691,2024-02-18,3,121.08,Defective product,Qualité,True,Sony Speaker LR134 ANC,13,14,464.73,Audio,Enceintes Bluetooth
+26,1205,984,2023-04-05,2,119.85,Wrong item,Logistique,True,Album: YU420,2,2,7.14,Musique,CD
+27,7484,436,2023-10-01,5,26.4,Damaged during transport,Logistique,True,Manga: SH402 Vol.15,45,40,22.99,Livres,BD & Manga
+28,2918,413,2023-12-16,3,70.38,Defective product,Qualité,True,Moulinex Appliance XN511,46,34,244.3,Maison & Cuisine,Petit électroménager
+29,7758,321,2023-06-11,2,495.58,Wrong item,Logistique,True,TCL Soundbar IA240 Standard,34,49,3283.15,TV & Vidéo,Home cinéma
+30,3959,494,2024-02-15,4,240.87,Not as described,Qualité,True,Pop/Rock: XW517,29,32,40.6,Musique,Pop/Rock
+31,5909,827,2023-08-29,3,433.66,Defective product,Qualité,True,Sony Camera LB527 24MP,4,14,381.86,Photo & Caméra,Appareils photo
+32,6655,981,2024-01-24,1,75.25,Customer changed mind,Client,False,Sony Controller AJ988,32,14,42.27,Jeux vidéo,Manettes
+33,8576,86,2023-10-30,1,352.34,Customer changed mind,Client,False,JBL Speaker OL885 ANC,13,12,133.17,Audio,Enceintes Bluetooth
+34,8372,348,2023-10-25,5,317.14,Damaged during transport,Logistique,True,School Supply TH210,14,33,8.0,Papeterie,Fournitures scolaires
+35,9165,402,2023-03-07,5,487.0,Damaged during transport,Logistique,True,Xiaomi Refurbished Phone BF864 409GB,25,46,1337.62,Téléphonie,Téléphones reconditionnés
+36,9086,546,2023-01-10,5,15.42,Damaged during transport,Logistique,True,Home Accessory PZ683,48,39,493.3,Maison & Cuisine,Accessoires maison
+37,5716,526,2023-02-25,1,202.14,Customer changed mind,Client,False,Notebook UJ176 A4,7,6,20.17,Papeterie,Cahiers
+38,8123,673,2023-03-12,1,380.35,Customer changed mind,Client,False,LG Home Cinema NR943,34,18,1177.08,TV & Vidéo,Home cinéma
+39,4592,759,2023-10-23,5,354.24,Damaged during transport,Logistique,True,Samsung Refurbished Phone KF946 321GB,25,11,875.71,Téléphonie,Téléphones reconditionnés
+40,4752,961,2023-12-01,5,436.4,Damaged during transport,Logistique,True,Nintendo Gift Card 50€,16,10,312.43,Jeux vidéo,Cartes prépayées
+41,2486,26,2023-10-03,4,270.65,Not as described,Qualité,True,Agenda ON834 2023,20,15,15.77,Papeterie,Agendas
+42,7151,521,2024-02-25,4,345.38,Not as described,Qualité,True,Home Accessory LP480,48,13,368.08,Maison & Cuisine,Accessoires maison
+43,3066,295,2023-07-08,5,454.79,Damaged during transport,Logistique,True,Sony Camera TE724 24MP,4,14,3629.56,Photo & Caméra,Appareils photo
+44,7784,540,2024-02-07,4,46.57,Not as described,Qualité,True,Sony SD Card Pro,8,14,73.97,Photo & Caméra,Accessoires photo
+45,9164,79,2023-09-16,5,350.94,Damaged during transport,Logistique,True,4K UHD: SR820,3,9,50.67,Films & Séries,4K UHD
+46,4307,382,2023-08-04,2,33.05,Wrong item,Logistique,True,Vinyl: FN825,6,25,21.66,Musique,Vinyles
+47,6043,338,2024-01-04,4,73.86,Not as described,Qualité,True,Game GJ596 Edition,11,10,148.08,Jeux vidéo,Jeux
+48,5233,904,2023-04-28,4,133.68,Not as described,Qualité,True,School Supply OB846,14,33,28.35,Papeterie,Fournitures scolaires
+49,332,90,2023-08-06,4,336.7,Not as described,Qualité,True,Apple Refurbished Phone DK516 501GB,25,37,654.23,Téléphonie,Téléphones reconditionnés
+50,1793,291,2023-11-27,2,117.82,Wrong item,Logistique,True,JBL Turntable ZW226,9,12,292.66,Audio,Platines vinyles
+51,1709,473,2023-04-29,4,115.81,Not as described,Qualité,True,Belkin Refurbished Phone EN717 125GB,25,43,1462.51,Téléphonie,Téléphones reconditionnés
+52,7369,197,2024-02-12,5,337.11,Damaged during transport,Logistique,True,"Samsung TV 75"" 4K",39,11,2242.15,TV & Vidéo,Téléviseurs
+53,1889,169,2023-04-23,1,274.68,Customer changed mind,Client,False,Book: XI796 (Art),26,23,10.78,Livres,Arts & Culture
+54,1715,216,2024-01-05,4,410.79,Not as described,Qualité,True,GoPro Tripod UI221,8,27,2526.7,Photo & Caméra,Accessoires photo
+55,8564,499,2024-03-24,3,125.42,Defective product,Qualité,True,Jazz: QE121,49,25,9.17,Musique,Jazz
+56,8921,376,2023-10-26,2,413.6,Wrong item,Logistique,True,Book: OV704 (Tech),1,50,15.15,Livres,Science & Tech
+57,1945,546,2023-04-19,2,154.02,Wrong item,Logistique,True,Home Accessory PZ683,48,39,493.3,Maison & Cuisine,Accessoires maison
+58,576,843,2023-08-28,5,257.1,Damaged during transport,Logistique,True,Sony Speaker DA346 BT 5.2,13,14,451.62,Audio,Enceintes Bluetooth
+59,4707,927,2023-12-24,3,197.65,Defective product,Qualité,True,Microsoft Notebook DT943 i5/18GB,41,26,2180.21,Informatique,PC portables
+60,892,770,2023-01-31,5,334.18,Damaged during transport,Logistique,True,Roman: HI358,42,35,8.3,Livres,Romans
+61,2697,701,2023-12-25,3,25.04,Defective product,Qualité,True,Sony TV Box UM382,12,14,2012.97,TV & Vidéo,Streaming & Box TV
+62,1171,966,2023-03-30,3,379.84,Defective product,Qualité,True,Roman: HR861,42,23,6.19,Livres,Romans
+63,8521,514,2023-03-15,4,28.51,Not as described,Qualité,True,Agenda GA248 2024,20,33,6.27,Papeterie,Agendas
+64,3180,197,2024-01-16,5,175.89,Damaged during transport,Logistique,True,"Samsung TV 75"" 4K",39,11,2242.15,TV & Vidéo,Téléviseurs
+65,6838,766,2024-01-07,2,449.28,Wrong item,Logistique,True,Panasonic TV Box PJ192,12,42,1844.18,TV & Vidéo,Streaming & Box TV
+66,4727,426,2023-01-05,2,132.2,Wrong item,Logistique,True,Pop/Rock: DL142,29,25,31.46,Musique,Pop/Rock
+67,1867,87,2023-10-19,1,199.59,Customer changed mind,Client,False,"LG TV 65"" OLED",39,18,2202.45,TV & Vidéo,Téléviseurs
+68,9504,47,2023-06-30,5,207.23,Damaged during transport,Logistique,True,JBL Speaker VM867 BT 5.2,13,12,1299.39,Audio,Enceintes Bluetooth
+69,2892,893,2023-09-27,1,44.84,Customer changed mind,Client,False,Vinyl: GW709,6,25,28.28,Musique,Vinyles
+70,7765,688,2023-06-29,2,28.73,Wrong item,Logistique,True,"Microsoft Monitor RK378 65"" QHD",21,26,1163.36,Informatique,Moniteurs
+71,210,390,2024-02-01,2,65.22,Wrong item,Logistique,True,Manual: LU803,37,40,25.95,Livres,Scolaire
+72,8594,354,2023-04-13,4,322.19,Not as described,Qualité,True,Bosch Appliance OJ573,46,13,789.53,Maison & Cuisine,Petit électroménager
+73,7793,822,2023-07-03,1,67.71,Customer changed mind,Client,False,"Lenovo Monitor FL550 65"" QHD",21,36,1778.87,Informatique,Moniteurs
+74,7453,79,2023-08-07,4,16.58,Not as described,Qualité,True,4K UHD: SR820,3,9,50.67,Films & Séries,4K UHD
+75,5074,509,2023-12-13,1,45.39,Customer changed mind,Client,False,Sennheiser Headphones XP109 ANC,22,8,1012.45,Audio,Casques
+76,6092,758,2023-01-07,1,121.99,Customer changed mind,Client,False,Dyson Cleaning NN907,18,39,864.49,Maison & Cuisine,Entretien
+77,9619,628,2024-02-22,2,294.55,Wrong item,Logistique,True,GoPro Camera SL311 24MP,4,27,2512.28,Photo & Caméra,Appareils photo
+78,4614,231,2023-01-28,1,109.26,Customer changed mind,Client,False,Marshall Turntable MS573,9,31,474.53,Audio,Platines vinyles
+79,925,572,2023-04-15,1,218.18,Customer changed mind,Client,False,4K UHD: AX307,3,25,55.86,Films & Séries,4K UHD
+80,1189,327,2023-09-12,5,488.32,Damaged during transport,Logistique,True,Microsoft Controller TI998,32,26,401.16,Jeux vidéo,Manettes
+81,3437,381,2023-07-05,4,25.18,Not as described,Qualité,True,Tefal Cleaning YI439,18,19,428.92,Maison & Cuisine,Entretien
+82,6757,716,2023-11-22,1,462.97,Customer changed mind,Client,False,DVD: IO636,30,25,41.06,Films & Séries,DVD
+83,3969,263,2023-01-28,1,497.79,Customer changed mind,Client,False,Blu-ray: FK375,10,28,79.91,Films & Séries,Blu-ray
+84,2357,632,2023-11-29,5,421.32,Damaged during transport,Logistique,True,Moulinex Cleaning YL804,18,34,734.17,Maison & Cuisine,Entretien
+85,6390,977,2023-12-27,5,394.08,Damaged during transport,Logistique,True,Anker Charger Standard,31,29,1170.08,Téléphonie,Accessoires
+86,3859,672,2023-01-16,1,189.89,Customer changed mind,Client,False,Lenovo Desktop XQ988 Ryzen 5/13GB,47,36,1891.3,Informatique,PC fixes
+87,5377,974,2023-03-04,5,464.2,Damaged during transport,Logistique,True,Manga: OU626 Vol.19,45,23,52.8,Livres,BD & Manga
+88,2843,399,2023-07-11,2,150.7,Wrong item,Logistique,True,Agenda CD227 2023,20,15,3.08,Papeterie,Agendas
+89,5171,134,2023-12-20,5,343.38,Damaged during transport,Logistique,True,Sony Amplifier BC693,19,14,1206.58,Audio,Hi-Fi
+90,4080,910,2024-02-13,2,31.02,Wrong item,Logistique,True,Book: VG713 (Art),26,23,22.98,Livres,Arts & Culture
+91,4656,383,2024-02-20,2,39.16,Wrong item,Logistique,True,Roman: VR457,42,35,33.44,Livres,Romans
+92,5824,505,2023-09-27,1,102.77,Customer changed mind,Client,False,4K UHD: YK660,3,3,35.5,Films & Séries,4K UHD
+93,1374,560,2023-08-07,1,231.4,Customer changed mind,Client,False,JBL Speaker AM957 BT 5.2,13,12,138.31,Audio,Enceintes Bluetooth
+94,1613,958,2023-05-15,1,275.25,Customer changed mind,Client,False,Asus Desktop BI635 Ryzen 7/17GB,47,52,875.54,Informatique,PC fixes
+95,4639,264,2023-06-02,3,298.52,Defective product,Qualité,True,Manual: OS401,37,40,47.94,Livres,Scolaire
+96,2476,844,2023-06-30,5,412.27,Damaged during transport,Logistique,True,Classical: CY755,36,3,16.54,Musique,Classique
+97,9100,609,2023-11-18,2,336.27,Wrong item,Logistique,True,Belkin Charger Plus,31,43,1235.11,Téléphonie,Accessoires
+98,3723,885,2024-01-13,2,292.34,Wrong item,Logistique,True,Tefal Cleaning WF223,18,19,794.92,Maison & Cuisine,Entretien
+99,731,10,2023-09-29,1,129.99,Customer changed mind,Client,False,Blu-ray: NX224,10,9,69.88,Films & Séries,Blu-ray

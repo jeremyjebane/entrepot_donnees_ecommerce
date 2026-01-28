@@ -1,0 +1,4 @@
+devise_id,code_devise,nom_devise,taux_vers_eur,date_taux,source_taux
+1,EUR,Euro,1.0,2024-03-01,API Frankfurter (historique)
+2,USD,Dollar US,0.9248127254231019,2024-03-01,API Frankfurter (historique)
+3,GBP,Livre Sterling,1.1683880917885685,2024-03-01,API Frankfurter (historique)

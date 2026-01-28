@@ -1,0 +1,7 @@
+raison_id,libelle_raison,categorie,imputable_vendeur
+1,Customer changed mind,Client,False
+2,Wrong item,Logistique,True
+3,Defective product,Qualité,True
+4,Not as described,Qualité,True
+5,Damaged during transport,Logistique,True
+6,,Autre,False

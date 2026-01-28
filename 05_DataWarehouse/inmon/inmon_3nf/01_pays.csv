@@ -1,0 +1,8 @@
+pays_id,code_pays,nom_pays,region
+1,FR,France,Europe Ouest
+2,UK,United Kingdom,Europe Ouest
+3,DE,Germany,Europe Centrale
+4,ES,Spain,Europe Sud
+5,IT,Italy,Europe Sud
+6,BE,Belgium,Europe Ouest
+7,PT,Portugal,Europe Sud

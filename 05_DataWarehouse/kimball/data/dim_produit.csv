@@ -1,0 +1,994 @@
+product_id,product_name,categorie,sub_category,marque,prix_catalogue,gamme_prix
+1,Book: HE650 (Tech),Livres,Science & Tech,Hachette,53.7,Milieu
+2,Album: TA128,Musique,CD,Sony Music,20.27,Entrée
+3,4K UHD: IO240,Films & Séries,4K UHD,Universal,12.77,Entrée
+4,Nikon Camera GY821 24MP,Photo & Caméra,Appareils photo,Nikon,3404.49,Premium
+5,Philips Kitchen Tool VM309,Maison & Cuisine,Cuisine,Philips,636.92,Premium
+6,Vinyl: RU435,Musique,Vinyles,Universal,7.0,Entrée
+7,Notebook RH110 96p,Papeterie,Cahiers,Bic,11.54,Entrée
+8,Fujifilm SD Card Pro,Photo & Caméra,Accessoires photo,Fujifilm,238.25,Haut
+9,Sennheiser Turntable MR538,Audio,Platines vinyles,Sennheiser,1325.04,Premium
+10,Blu-ray: NX224,Films & Séries,Blu-ray,StudioCanal,69.88,Milieu
+11,Game TX415 Edition,Jeux vidéo,Jeux,Nintendo,642.03,Premium
+12,Samsung TV Box DF117,TV & Vidéo,Streaming & Box TV,Samsung,1904.61,Premium
+13,JBL Speaker GD412 BT 5.2,Audio,Enceintes Bluetooth,JBL,321.14,Haut
+14,Vinyl: SJ805,Musique,Vinyles,Sony Music,34.43,Entrée
+15,Bosch Kitchen Tool WJ760,Maison & Cuisine,Cuisine,Bosch,882.19,Premium
+16,Sony Tripod MC209,Photo & Caméra,Accessoires photo,Sony,2664.71,Premium
+17,School Supply CM389,Papeterie,Fournitures scolaires,Stabilo,16.04,Entrée
+18,Yamaha Speaker RW216 ANC,Audio,Enceintes Bluetooth,Yamaha,1473.24,Premium
+19,Pen Oxford DU250,Papeterie,Stylos,Oxford,14.3,Entrée
+20,School Supply LO747,Papeterie,Fournitures scolaires,Bic,37.87,Entrée
+21,Sony Gift Card 25€,Jeux vidéo,Cartes prépayées,Sony,452.73,Haut
+22,LG Projector HR631 Plus,TV & Vidéo,Vidéoprojecteurs,LG,1054.66,Premium
+23,Tefal Cleaning XM654,Maison & Cuisine,Entretien,Tefal,688.54,Premium
+24,Yamaha Amplifier KA969,Audio,Hi-Fi,Yamaha,643.39,Premium
+25,Notebook LF717 96p,Papeterie,Cahiers,Stabilo,37.28,Entrée
+26,Agenda ON834 2023,Papeterie,Agendas,Stabilo,15.77,Entrée
+27,"Logitech Monitor NY564 55"" FHD",Informatique,Moniteurs,Logitech,1215.65,Premium
+28,JBL Headphones PC423 ANC,Audio,Casques,JBL,29.55,Entrée
+29,Razer Console WC112,Jeux vidéo,Consoles,Razer,757.76,Premium
+30,Nikon SD Card Plus,Photo & Caméra,Accessoires photo,Nikon,2129.54,Premium
+31,Tefal Cleaning TN119,Maison & Cuisine,Entretien,Tefal,293.89,Haut
+32,Sony TV Box RJ194,TV & Vidéo,Streaming & Box TV,Sony,2951.92,Premium
+33,Sony Camera NG943 Full Frame,Photo & Caméra,Appareils photo,Sony,2872.14,Premium
+34,Logitech HDD 256GB,Informatique,Stockage,Logitech,96.75,Milieu
+35,Huawei Refurbished Phone UN248 462GB,Téléphonie,Téléphones reconditionnés,Huawei,841.33,Premium
+36,Samsung Projector CB800 Pro,TV & Vidéo,Vidéoprojecteurs,Samsung,904.51,Premium
+37,Book: KS800 (Art),Livres,Arts & Culture,Glénat,24.66,Entrée
+38,Sony Console DJ709,Jeux vidéo,Consoles,Sony,164.0,Milieu
+39,Samsung Tablet WE782 87GB,Informatique,Tablettes,Samsung,1588.99,Premium
+40,Canon Action Cam XO570 5K,Photo & Caméra,Caméras,Canon,1027.1,Premium
+41,School Supply PL427,Papeterie,Fournitures scolaires,Bic,7.62,Entrée
+42,Pop/Rock: JV383,Musique,Pop/Rock,Warner,11.57,Entrée
+43,DVD: OX807,Films & Séries,DVD,Universal,78.64,Milieu
+44,Album: GH947,Musique,CD,Warner,21.9,Entrée
+45,Huawei PowerBank Pro,Téléphonie,Accessoires,Huawei,1313.38,Premium
+46,DVD: YO457,Films & Séries,DVD,Universal,51.13,Milieu
+47,JBL Speaker VM867 BT 5.2,Audio,Enceintes Bluetooth,JBL,1299.39,Premium
+48,Microsoft Controller PV470,Jeux vidéo,Manettes,Microsoft,134.77,Milieu
+49,Nintendo Controller ZU524,Jeux vidéo,Manettes,Nintendo,641.12,Premium
+50,DVD: TF911,Films & Séries,DVD,Warner,26.02,Entrée
+51,Yamaha Headphones ZU508 BT 5.2,Audio,Casques,Yamaha,993.78,Premium
+52,Sony Turntable OX578,Audio,Platines vinyles,Sony,1452.64,Premium
+53,Nintendo Controller BJ491,Jeux vidéo,Manettes,Nintendo,416.49,Haut
+54,GoPro SD Card Pro,Photo & Caméra,Accessoires photo,GoPro,2007.72,Premium
+55,Box Set: RA615,Films & Séries,Coffrets,Disney,64.85,Milieu
+56,Fujifilm Action Cam LN446 5K,Photo & Caméra,Caméras,Fujifilm,1494.6,Premium
+57,Samsung Soundbar FN728 Plus,TV & Vidéo,Home cinéma,Samsung,3105.74,Premium
+58,Box Set: WY531,Films & Séries,Coffrets,Disney,20.96,Entrée
+59,Nikon Camera KS649 24MP,Photo & Caméra,Appareils photo,Nikon,2868.52,Premium
+60,Box Set: SE581,Films & Séries,Coffrets,Disney,70.23,Milieu
+61,Bosch Cleaning DW900,Maison & Cuisine,Entretien,Bosch,305.92,Haut
+62,Nikon Camera DL747 Full Frame,Photo & Caméra,Appareils photo,Nikon,3552.72,Premium
+63,Anker Smartphone ZM280 449GB,Téléphonie,Smartphones,Anker,848.31,Premium
+64,Game VR398 Edition,Jeux vidéo,Jeux,SteelSeries,254.68,Haut
+65,Sennheiser Turntable VD644,Audio,Platines vinyles,Sennheiser,769.76,Premium
+66,Canon Action Cam UQ194 5K,Photo & Caméra,Caméras,Canon,3730.96,Premium
+67,Fujifilm Action Cam VJ611 5K,Photo & Caméra,Caméras,Fujifilm,3721.37,Premium
+68,4K UHD: SD859,Films & Séries,4K UHD,Warner,58.35,Milieu
+69,Marshall Turntable PS222,Audio,Platines vinyles,Marshall,1334.11,Premium
+70,Tefal Cleaning UK158,Maison & Cuisine,Entretien,Tefal,311.98,Haut
+71,Microsoft Gift Card 50€,Jeux vidéo,Cartes prépayées,Microsoft,540.58,Premium
+72,Anker Smartphone VE966 148GB,Téléphonie,Smartphones,Anker,1792.01,Premium
+73,Huawei Refurbished Phone IW331 399GB,Téléphonie,Téléphones reconditionnés,Huawei,1697.99,Premium
+74,Box Set: UF561,Films & Séries,Coffrets,Universal,69.16,Milieu
+75,Classical: SL911,Musique,Classique,EMI,9.8,Entrée
+76,School Supply JX211,Papeterie,Fournitures scolaires,Clairefontaine,19.42,Entrée
+77,Moulinex Cleaning DV431,Maison & Cuisine,Entretien,Moulinex,527.49,Premium
+78,Sony Tripod RM797,Photo & Caméra,Accessoires photo,Sony,754.37,Premium
+79,4K UHD: SR820,Films & Séries,4K UHD,StudioCanal,50.67,Milieu
+80,Notebook QH720 A5,Papeterie,Cahiers,Bic,22.34,Entrée
+81,JBL Headphones HD262 BT 5.2,Audio,Casques,JBL,1340.59,Premium
+82,Box Set: HZ457,Films & Séries,Coffrets,Warner,57.67,Milieu
+83,Manual: SI909,Livres,Scolaire,Flammarion,18.39,Entrée
+84,Book: MB676 (Tech),Livres,Science & Tech,Glénat,14.99,Entrée
+85,Lenovo Router WR446 Plus,Informatique,Réseau,Lenovo,1126.0,Premium
+86,JBL Speaker OL885 ANC,Audio,Enceintes Bluetooth,JBL,133.17,Milieu
+87,"LG TV 65"" OLED",TV & Vidéo,Téléviseurs,LG,2202.45,Premium
+88,Bosch Cleaning TO740,Maison & Cuisine,Entretien,Bosch,509.75,Premium
+89,Moulinex Kitchen Tool MV986,Maison & Cuisine,Cuisine,Moulinex,509.35,Premium
+90,Apple Refurbished Phone DK516 501GB,Téléphonie,Téléphones reconditionnés,Apple,654.23,Premium
+91,Samsung TV Box UU138,TV & Vidéo,Streaming & Box TV,Samsung,3274.53,Premium
+92,Notebook DR634 A4,Papeterie,Cahiers,Stabilo,17.18,Entrée
+93,Acer Router AB772 Pro,Informatique,Réseau,Acer,2109.99,Premium
+94,Acer Tablet MQ919 198GB,Informatique,Tablettes,Acer,2332.64,Premium
+95,Sony Headphones AF573 BT 5.2,Audio,Casques,Sony,1468.97,Premium
+96,School Supply AG166,Papeterie,Fournitures scolaires,Stabilo,25.82,Entrée
+97,Dyson Kitchen Tool XN298,Maison & Cuisine,Cuisine,Dyson,876.49,Premium
+98,Nintendo Controller PB704,Jeux vidéo,Manettes,Nintendo,76.01,Milieu
+99,Apple Fitness Tracker XU106,Téléphonie,Objets connectés,Apple,343.9,Haut
+100,Microsoft Notebook PA582 i7/31GB,Informatique,PC portables,Microsoft,969.24,Premium
+101,"Acer Monitor RS549 65"" QHD",Informatique,Moniteurs,Acer,2141.78,Premium
+102,DVD: CD205,Films & Séries,DVD,StudioCanal,79.57,Milieu
+103,Samsung Tablet ST935 74GB,Informatique,Tablettes,Samsung,2041.59,Premium
+104,Yamaha Turntable AV515,Audio,Platines vinyles,Yamaha,254.64,Haut
+105,Sony Console LA470,Jeux vidéo,Consoles,Sony,112.58,Milieu
+106,Yamaha Turntable RG680,Audio,Platines vinyles,Yamaha,872.38,Premium
+107,Box Set: VN109,Films & Séries,Coffrets,Warner,47.57,Entrée
+108,Acer Notebook JF428 Ryzen 5/24GB,Informatique,PC portables,Acer,928.32,Premium
+109,Box Set: KP653,Films & Séries,Coffrets,Warner,57.36,Milieu
+110,Roman: HZ660,Livres,Romans,Albin Michel,37.7,Entrée
+111,DVD: WO519,Films & Séries,DVD,Disney,27.17,Entrée
+112,DVD: VJ516,Films & Séries,DVD,Disney,65.51,Milieu
+113,Acer Tablet JO547 196GB,Informatique,Tablettes,Acer,1827.56,Premium
+114,"Microsoft Monitor QQ577 43"" FHD",Informatique,Moniteurs,Microsoft,1547.57,Premium
+115,SteelSeries Gift Card 25€,Jeux vidéo,Cartes prépayées,SteelSeries,392.07,Haut
+116,Tefal Kitchen Tool LY950,Maison & Cuisine,Cuisine,Tefal,126.12,Milieu
+117,Sony Lens 50mm f/1.4,Photo & Caméra,Objectifs,Sony,2447.46,Premium
+118,Game WS652 Edition,Jeux vidéo,Jeux,SteelSeries,121.3,Milieu
+119,Tefal Kitchen Tool AO996,Maison & Cuisine,Cuisine,Tefal,258.65,Haut
+120,Pen Bic KA740,Papeterie,Stylos,Bic,30.97,Entrée
+121,Samsung Smartwatch ON252,Téléphonie,Objets connectés,Samsung,550.32,Premium
+122,Google Smartwatch BM950,Téléphonie,Objets connectés,Google,1303.81,Premium
+123,Microsoft Mouse GA379,Informatique,Périphériques,Microsoft,1630.89,Premium
+124,Sony Hi-Fi System UO384,Audio,Hi-Fi,Sony,234.91,Haut
+125,Philips Kitchen Tool QY306,Maison & Cuisine,Cuisine,Philips,504.56,Premium
+126,Nintendo Gift Card 50€,Jeux vidéo,Cartes prépayées,Nintendo,443.34,Haut
+127,4K UHD: JD144,Films & Séries,4K UHD,StudioCanal,46.86,Entrée
+128,SteelSeries Controller BK247,Jeux vidéo,Manettes,SteelSeries,647.4,Premium
+129,Pop/Rock: JT143,Musique,Pop/Rock,Universal,43.12,Entrée
+130,Book: TN136 (Tech),Livres,Science & Tech,Flammarion,9.8,Entrée
+131,Sony Controller FU398,Jeux vidéo,Manettes,Sony,54.68,Milieu
+132,GoPro SD Card Pro,Photo & Caméra,Accessoires photo,GoPro,2626.48,Premium
+133,Notebook UD774 A4,Papeterie,Cahiers,Clairefontaine,9.57,Entrée
+134,Sony Amplifier BC693,Audio,Hi-Fi,Sony,1206.58,Premium
+135,Sony Camera PF497 APS-C,Photo & Caméra,Appareils photo,Sony,465.95,Haut
+136,Nintendo Console GK607,Jeux vidéo,Consoles,Nintendo,610.57,Premium
+137,Notebook KP384 A5,Papeterie,Cahiers,Clairefontaine,15.62,Entrée
+138,Panasonic Projector IT739 Standard,TV & Vidéo,Vidéoprojecteurs,Panasonic,2544.19,Premium
+139,Game KI818 Edition,Jeux vidéo,Jeux,Nintendo,682.2,Premium
+140,Panasonic Home Cinema MP169,TV & Vidéo,Home cinéma,Panasonic,391.07,Haut
+141,Pen Oxford ZH268,Papeterie,Stylos,Oxford,9.7,Entrée
+142,Canon Tripod LE689,Photo & Caméra,Accessoires photo,Canon,2305.14,Premium
+143,Belkin Refurbished Phone AI264 136GB,Téléphonie,Téléphones reconditionnés,Belkin,1064.5,Premium
+144,Canon Camera QI990 Full Frame,Photo & Caméra,Appareils photo,Canon,310.93,Haut
+145,Acer SSD 256GB,Informatique,Stockage,Acer,1647.13,Premium
+146,Apple Refurbished Phone QO515 415GB,Téléphonie,Téléphones reconditionnés,Apple,874.38,Premium
+147,Sennheiser Speaker RU157 ANC,Audio,Enceintes Bluetooth,Sennheiser,22.7,Entrée
+148,DVD: CL772,Films & Séries,DVD,StudioCanal,52.15,Milieu
+149,Manga: OJ688 Vol.6,Livres,BD & Manga,Albin Michel,21.29,Entrée
+150,Notebook AA523 A5,Papeterie,Cahiers,Stabilo,22.85,Entrée
+151,Panasonic Projector BD701 Standard,TV & Vidéo,Vidéoprojecteurs,Panasonic,2987.63,Premium
+152,Book: FG688 (Art),Livres,Arts & Culture,Pocket,41.53,Entrée
+153,"HP Monitor NM939 43"" QHD",Informatique,Moniteurs,HP,982.17,Premium
+154,JBL Headphones OJ446 BT 5.2,Audio,Casques,JBL,409.04,Haut
+155,BD: UE322 Tome 16,Livres,BD & Manga,Glénat,10.32,Entrée
+156,Sony Headphones ER597 Hi-Res,Audio,Casques,Sony,953.37,Premium
+157,Microsoft Gift Card 100€,Jeux vidéo,Cartes prépayées,Microsoft,117.91,Milieu
+158,DVD: ZO171,Films & Séries,DVD,StudioCanal,8.45,Entrée
+159,Xiaomi Smartwatch SX679,Téléphonie,Objets connectés,Xiaomi,1002.07,Premium
+160,Philips Appliance GZ360,Maison & Cuisine,Petit électroménager,Philips,368.11,Haut
+161,Roman: IG255,Livres,Romans,Flammarion,49.82,Entrée
+162,Bosch Kitchen Tool IV518,Maison & Cuisine,Cuisine,Bosch,527.92,Premium
+163,Agenda MM867 2024,Papeterie,Agendas,Clairefontaine,13.96,Entrée
+164,Bosch Appliance PV974,Maison & Cuisine,Petit électroménager,Bosch,397.15,Haut
+165,Philips Projector TJ656 Pro,TV & Vidéo,Vidéoprojecteurs,Philips,2043.95,Premium
+166,Pen Stabilo DW317,Papeterie,Stylos,Stabilo,29.13,Entrée
+167,"Seagate Monitor QD500 50"" 4K",Informatique,Moniteurs,Seagate,1777.21,Premium
+168,DVD: IK107,Films & Séries,DVD,StudioCanal,8.89,Entrée
+169,Book: XI796 (Art),Livres,Arts & Culture,Glénat,10.78,Entrée
+170,Manual: TA646,Livres,Scolaire,Pocket,30.56,Entrée
+171,Classical: OG905,Musique,Classique,Universal,25.19,Entrée
+172,"Seagate Monitor WL535 43"" 4K",Informatique,Moniteurs,Seagate,1467.56,Premium
+173,Canon SD Card Plus,Photo & Caméra,Accessoires photo,Canon,2512.31,Premium
+174,Sony TV Box WG800,TV & Vidéo,Streaming & Box TV,Sony,2638.29,Premium
+175,Acer Desktop HW677 i5/19GB,Informatique,PC fixes,Acer,1725.65,Premium
+176,Dyson Kitchen Tool BZ879,Maison & Cuisine,Cuisine,Dyson,285.66,Haut
+177,Blu-ray: GW882,Films & Séries,Blu-ray,Universal,72.07,Milieu
+178,Nintendo Console ZM586,Jeux vidéo,Consoles,Nintendo,314.68,Haut
+179,Bose Headphones HI967 ANC,Audio,Casques,Bose,435.29,Haut
+180,Sony SD Card Standard,Photo & Caméra,Accessoires photo,Sony,486.43,Haut
+181,Sennheiser Amplifier MK599,Audio,Hi-Fi,Sennheiser,536.42,Premium
+182,Vinyl: AK360,Musique,Vinyles,Warner,41.77,Entrée
+183,Home Accessory TX944,Maison & Cuisine,Accessoires maison,Bosch,208.58,Haut
+184,Pop/Rock: DD599,Musique,Pop/Rock,Sony Music,43.44,Entrée
+185,Tefal Kitchen Tool CI630,Maison & Cuisine,Cuisine,Tefal,480.55,Haut
+186,Agenda GG615 2023,Papeterie,Agendas,Oxford,24.26,Entrée
+187,"Philips TV 50"" 4K",TV & Vidéo,Téléviseurs,Philips,1800.92,Premium
+188,"TCL TV 65"" OLED",TV & Vidéo,Téléviseurs,TCL,325.74,Haut
+189,Sony Lens 24-70mm f/2.8,Photo & Caméra,Objectifs,Sony,3637.51,Premium
+190,"Samsung Monitor XW655 32"" QHD",Informatique,Moniteurs,Samsung,887.64,Premium
+191,Tefal Kitchen Tool CJ147,Maison & Cuisine,Cuisine,Tefal,61.02,Milieu
+192,Roman: BW730,Livres,Romans,Gallimard,54.96,Milieu
+193,Sony Controller QV832,Jeux vidéo,Manettes,Sony,536.64,Premium
+194,Microsoft Console CK850,Jeux vidéo,Consoles,Microsoft,431.26,Haut
+195,Sony Speaker MN700 ANC,Audio,Enceintes Bluetooth,Sony,573.04,Premium
+196,Microsoft Controller BT277,Jeux vidéo,Manettes,Microsoft,659.42,Premium
+197,"Samsung TV 75"" 4K",TV & Vidéo,Téléviseurs,Samsung,2242.15,Premium
+198,Belkin PowerBank Plus,Téléphonie,Accessoires,Belkin,597.09,Premium
+199,SteelSeries Console IN354,Jeux vidéo,Consoles,SteelSeries,694.7,Premium
+200,"Samsung TV 65"" QLED",TV & Vidéo,Téléviseurs,Samsung,2349.74,Premium
+201,"Panasonic TV 55"" 4K",TV & Vidéo,Téléviseurs,Panasonic,1351.28,Premium
+202,Jazz: HQ749,Musique,Jazz,Universal,14.08,Entrée
+203,Nintendo Gift Card 50€,Jeux vidéo,Cartes prépayées,Nintendo,771.44,Premium
+204,Home Accessory JL215,Maison & Cuisine,Accessoires maison,Moulinex,580.46,Premium
+205,Belkin Smartphone KR794 448GB,Téléphonie,Smartphones,Belkin,599.4,Premium
+206,HP HDD 256GB,Informatique,Stockage,HP,476.12,Haut
+207,HP Laptop FU217 i5/22GB,Informatique,PC portables,HP,436.2,Haut
+208,Sony Camera OQ382 Full Frame,Photo & Caméra,Appareils photo,Sony,1675.27,Premium
+209,Vinyl: MD651,Musique,Vinyles,Universal,45.05,Entrée
+210,Pen Stabilo FJ428,Papeterie,Stylos,Stabilo,16.12,Entrée
+211,Pop/Rock: EQ446,Musique,Pop/Rock,Sony Music,23.27,Entrée
+212,DVD: VQ793,Films & Séries,DVD,Warner,28.16,Entrée
+213,Huawei Smartphone ES558 104GB,Téléphonie,Smartphones,Huawei,893.1,Premium
+214,Dyson Appliance MB156,Maison & Cuisine,Petit électroménager,Dyson,880.99,Premium
+215,BD: JW202 Tome 11,Livres,BD & Manga,Hachette,24.86,Entrée
+216,GoPro Tripod UI221,Photo & Caméra,Accessoires photo,GoPro,2526.7,Premium
+217,Bosch Appliance KF234,Maison & Cuisine,Petit électroménager,Bosch,323.92,Haut
+218,Google PowerBank Plus,Téléphonie,Accessoires,Google,374.38,Haut
+219,Pop/Rock: BT537,Musique,Pop/Rock,EMI,38.3,Entrée
+220,4K UHD: SH920,Films & Séries,4K UHD,StudioCanal,74.12,Milieu
+221,Pop/Rock: UE240,Musique,Pop/Rock,EMI,7.11,Entrée
+222,LG Projector GG312 Plus,TV & Vidéo,Vidéoprojecteurs,LG,1581.36,Premium
+223,Vinyl: ZK620,Musique,Vinyles,Universal,19.26,Entrée
+224,LG Projector RZ455 Plus,TV & Vidéo,Vidéoprojecteurs,LG,1555.0,Premium
+225,Game TU683 Edition,Jeux vidéo,Jeux,Nintendo,798.59,Premium
+226,Samsung TV Box RX567,TV & Vidéo,Streaming & Box TV,Samsung,1021.38,Premium
+227,Moulinex Kitchen Tool KU834,Maison & Cuisine,Cuisine,Moulinex,538.08,Premium
+228,Tefal Kitchen Tool CF279,Maison & Cuisine,Cuisine,Tefal,354.62,Haut
+229,Fujifilm Lens 50mm f/1.4,Photo & Caméra,Objectifs,Fujifilm,1131.5,Premium
+230,4K UHD: IG829,Films & Séries,4K UHD,Disney,19.46,Entrée
+231,Marshall Turntable MS573,Audio,Platines vinyles,Marshall,474.53,Haut
+232,"Samsung TV 32"" 4K",TV & Vidéo,Téléviseurs,Samsung,2370.6,Premium
+233,Yamaha Turntable RE314,Audio,Platines vinyles,Yamaha,1091.2,Premium
+234,"Logitech Monitor PQ199 65"" 4K",Informatique,Moniteurs,Logitech,1273.33,Premium
+235,HP Keyboard WO293,Informatique,Périphériques,HP,209.82,Haut
+236,Moulinex Kitchen Tool YJ287,Maison & Cuisine,Cuisine,Moulinex,898.98,Premium
+237,Notebook JI742 96p,Papeterie,Cahiers,Oxford,23.72,Entrée
+238,Agenda PX324 2023,Papeterie,Agendas,Stabilo,11.59,Entrée
+239,Anker Fitness Tracker FQ935,Téléphonie,Objets connectés,Anker,895.56,Premium
+240,Apple Smartphone QO389 400GB,Téléphonie,Smartphones,Apple,1605.6,Premium
+241,DVD: GM130,Films & Séries,DVD,StudioCanal,53.87,Milieu
+242,Manual: PQ923,Livres,Scolaire,Gallimard,44.54,Entrée
+243,Google PowerBank Pro,Téléphonie,Accessoires,Google,496.4,Haut
+244,Canon Lens 24-70mm f/2.8,Photo & Caméra,Objectifs,Canon,1539.54,Premium
+245,DVD: XL323,Films & Séries,DVD,StudioCanal,14.01,Entrée
+246,SteelSeries Gift Card 25€,Jeux vidéo,Cartes prépayées,SteelSeries,648.66,Premium
+247,Panasonic Soundbar SJ669 Plus,TV & Vidéo,Home cinéma,Panasonic,1348.99,Premium
+248,Book: JU228 (Tech),Livres,Science & Tech,Glénat,38.89,Entrée
+249,SteelSeries Gift Card 25€,Jeux vidéo,Cartes prépayées,SteelSeries,791.27,Premium
+250,Microsoft Desktop DU450 Ryzen 7/24GB,Informatique,PC fixes,Microsoft,1068.09,Premium
+251,Apple HDD 512GB,Informatique,Stockage,Apple,1382.24,Premium
+252,Razer Console LC150,Jeux vidéo,Consoles,Razer,371.27,Haut
+253,BD: WM614 Tome 12,Livres,BD & Manga,Flammarion,20.96,Entrée
+254,Xiaomi Case CL845,Téléphonie,Accessoires,Xiaomi,116.16,Milieu
+255,Tefal Kitchen Tool KA471,Maison & Cuisine,Cuisine,Tefal,219.73,Haut
+256,Samsung Charger Pro,Téléphonie,Accessoires,Samsung,842.15,Premium
+257,"HP Monitor OQ268 55"" QHD",Informatique,Moniteurs,HP,123.68,Milieu
+258,School Supply HU377,Papeterie,Fournitures scolaires,Oxford,38.86,Entrée
+259,Notebook TK338 96p,Papeterie,Cahiers,Clairefontaine,37.97,Entrée
+260,JBL Headphones NG196 Hi-Res,Audio,Casques,JBL,758.21,Premium
+261,Marshall Headphones US743 BT 5.2,Audio,Casques,Marshall,52.44,Milieu
+262,Box Set: AA339,Films & Séries,Coffrets,Universal,46.09,Entrée
+263,Blu-ray: FK375,Films & Séries,Blu-ray,Disney,79.91,Milieu
+264,Manual: OS401,Livres,Scolaire,Albin Michel,47.94,Entrée
+265,Lenovo SSD 512GB,Informatique,Stockage,Lenovo,239.15,Haut
+266,Manual: AM440,Livres,Scolaire,Albin Michel,48.34,Entrée
+267,DVD: FA236,Films & Séries,DVD,Disney,7.79,Entrée
+268,Classical: DE372,Musique,Classique,Sony Music,29.72,Entrée
+269,Classical: HK672,Musique,Classique,Warner,33.1,Entrée
+270,Book: UC491 (Art),Livres,Arts & Culture,Hachette,57.97,Milieu
+271,DVD: EV675,Films & Séries,DVD,Warner,7.56,Entrée
+272,Game FI167 Edition,Jeux vidéo,Jeux,Razer,329.19,Haut
+273,Pop/Rock: LE735,Musique,Pop/Rock,Warner,35.79,Entrée
+274,Moulinex Kitchen Tool YP283,Maison & Cuisine,Cuisine,Moulinex,694.17,Premium
+275,Game NS740 Edition,Jeux vidéo,Jeux,Microsoft,664.05,Premium
+276,Blu-ray: WG894,Films & Séries,Blu-ray,StudioCanal,18.66,Entrée
+277,"Samsung TV 65"" QLED",TV & Vidéo,Téléviseurs,Samsung,2059.8,Premium
+278,Classical: UO474,Musique,Classique,Sony Music,9.71,Entrée
+279,Xiaomi Refurbished Phone KE623 477GB,Téléphonie,Téléphones reconditionnés,Xiaomi,1488.92,Premium
+280,Home Accessory RF265,Maison & Cuisine,Accessoires maison,Dyson,827.31,Premium
+281,School Supply MP592,Papeterie,Fournitures scolaires,Clairefontaine,8.02,Entrée
+282,Lenovo Keyboard TS632,Informatique,Périphériques,Lenovo,823.38,Premium
+283,LG TV Box KQ471,TV & Vidéo,Streaming & Box TV,LG,438.52,Haut
+284,Tefal Appliance TT886,Maison & Cuisine,Petit électroménager,Tefal,765.88,Premium
+285,Anker Charger Standard,Téléphonie,Accessoires,Anker,1411.91,Premium
+286,Lenovo SSD 256GB,Informatique,Stockage,Lenovo,2294.43,Premium
+287,Roman: OR901,Livres,Romans,Glénat,36.64,Entrée
+288,Manga: YC359 Vol.17,Livres,BD & Manga,Hachette,30.85,Entrée
+289,Notebook WL220 A4,Papeterie,Cahiers,Stabilo,12.55,Entrée
+290,JBL Amplifier EW163,Audio,Hi-Fi,JBL,1478.71,Premium
+291,JBL Turntable ZW226,Audio,Platines vinyles,JBL,292.66,Haut
+292,School Supply RB556,Papeterie,Fournitures scolaires,Clairefontaine,12.88,Entrée
+293,Roman: VC902,Livres,Romans,Flammarion,40.7,Entrée
+294,Blu-ray: SH771,Films & Séries,Blu-ray,StudioCanal,28.37,Entrée
+295,Sony Camera TE724 24MP,Photo & Caméra,Appareils photo,Sony,3629.56,Premium
+296,Book: NT497 (Art),Livres,Arts & Culture,Pocket,6.37,Entrée
+297,Canon Camera SH506 24MP,Photo & Caméra,Appareils photo,Canon,718.99,Premium
+298,Bosch Appliance DD423,Maison & Cuisine,Petit électroménager,Bosch,879.29,Premium
+299,Pop/Rock: JP516,Musique,Pop/Rock,EMI,35.21,Entrée
+300,TCL TV Box ZM195,TV & Vidéo,Streaming & Box TV,TCL,334.03,Haut
+301,Samsung Laptop RG216 i7/20GB,Informatique,PC portables,Samsung,1328.23,Premium
+302,Agenda JZ719 2024,Papeterie,Agendas,Clairefontaine,25.9,Entrée
+303,"Panasonic TV 32"" OLED",TV & Vidéo,Téléviseurs,Panasonic,1122.5,Premium
+304,Manual: NM186,Livres,Scolaire,Gallimard,9.94,Entrée
+305,LG TV Box OX502,TV & Vidéo,Streaming & Box TV,LG,2750.56,Premium
+306,GoPro Camera BU385 24MP,Photo & Caméra,Appareils photo,GoPro,2887.07,Premium
+307,Classical: EZ989,Musique,Classique,Universal,19.04,Entrée
+308,Notebook UT452 96p,Papeterie,Cahiers,Oxford,39.78,Entrée
+309,Samsung Case TP386,Téléphonie,Accessoires,Samsung,1501.56,Premium
+310,OnePlus Refurbished Phone WK489 370GB,Téléphonie,Téléphones reconditionnés,OnePlus,369.26,Haut
+311,Book: WL873 (Art),Livres,Arts & Culture,Flammarion,12.3,Entrée
+312,Philips Home Cinema TA772,TV & Vidéo,Home cinéma,Philips,2355.44,Premium
+313,Samsung Refurbished Phone YZ779 272GB,Téléphonie,Téléphones reconditionnés,Samsung,1226.29,Premium
+314,Manual: GY180,Livres,Scolaire,Hachette,43.07,Entrée
+315,Google Refurbished Phone TV334 157GB,Téléphonie,Téléphones reconditionnés,Google,226.33,Haut
+316,Vinyl: JR558,Musique,Vinyles,Warner,43.54,Entrée
+317,Agenda RS362 2025,Papeterie,Agendas,Oxford,39.46,Entrée
+318,SteelSeries Gift Card 25€,Jeux vidéo,Cartes prépayées,SteelSeries,392.54,Haut
+319,DVD: HK764,Films & Séries,DVD,Warner,75.88,Milieu
+320,Manual: ZB239,Livres,Scolaire,Glénat,37.01,Entrée
+321,TCL Soundbar IA240 Standard,TV & Vidéo,Home cinéma,TCL,3283.15,Premium
+322,SteelSeries Controller DT853,Jeux vidéo,Manettes,SteelSeries,471.22,Haut
+323,"Seagate Monitor GJ812 65"" QHD",Informatique,Moniteurs,Seagate,266.71,Haut
+324,Pop/Rock: UB407,Musique,Pop/Rock,Warner,35.49,Entrée
+325,Samsung Webcam LP136,Informatique,Périphériques,Samsung,634.65,Premium
+326,Sony SD Card Plus,Photo & Caméra,Accessoires photo,Sony,2363.92,Premium
+327,Microsoft Controller TI998,Jeux vidéo,Manettes,Microsoft,401.16,Haut
+328,Bose Hi-Fi System GB898,Audio,Hi-Fi,Bose,507.39,Premium
+329,Nikon Lens 35mm f/1.8,Photo & Caméra,Objectifs,Nikon,3249.32,Premium
+330,Vinyl: WA504,Musique,Vinyles,Warner,37.73,Entrée
+331,Manual: IV733,Livres,Scolaire,Hachette,19.16,Entrée
+332,Sony Home Cinema FS969,TV & Vidéo,Home cinéma,Sony,857.0,Premium
+333,Notebook PQ946 A4,Papeterie,Cahiers,Stabilo,13.93,Entrée
+334,Agenda HQ546 2023,Papeterie,Agendas,Clairefontaine,19.07,Entrée
+335,Pop/Rock: XK393,Musique,Pop/Rock,Sony Music,39.43,Entrée
+336,"LG TV 43"" OLED",TV & Vidéo,Téléviseurs,LG,1028.49,Premium
+337,Philips TV Box VD888,TV & Vidéo,Streaming & Box TV,Philips,1374.33,Premium
+338,Game GJ596 Edition,Jeux vidéo,Jeux,Nintendo,148.08,Milieu
+339,Sony Home Cinema NN747,TV & Vidéo,Home cinéma,Sony,1337.33,Premium
+340,Dyson Appliance JW872,Maison & Cuisine,Petit électroménager,Dyson,897.73,Premium
+341,Bosch Appliance KY306,Maison & Cuisine,Petit électroménager,Bosch,751.53,Premium
+342,Belkin Case NX636,Téléphonie,Accessoires,Belkin,425.68,Haut
+343,Roman: NA632,Livres,Romans,Hachette,56.41,Milieu
+344,Anker Refurbished Phone PP883 377GB,Téléphonie,Téléphones reconditionnés,Anker,1083.25,Premium
+345,Sony Action Cam EQ608 5K,Photo & Caméra,Caméras,Sony,1891.67,Premium
+346,Huawei Case YG983,Téléphonie,Accessoires,Huawei,1028.52,Premium
+347,Sony Hi-Fi System ZT897,Audio,Hi-Fi,Sony,983.25,Premium
+348,School Supply TH210,Papeterie,Fournitures scolaires,Clairefontaine,8.0,Entrée
+349,Pen Stabilo YK918,Papeterie,Stylos,Stabilo,18.41,Entrée
+350,Moulinex Appliance PJ934,Maison & Cuisine,Petit électroménager,Moulinex,620.76,Premium
+351,DVD: VW255,Films & Séries,DVD,Disney,31.1,Entrée
+352,Notebook TX561 A4,Papeterie,Cahiers,Bic,16.03,Entrée
+353,Agenda OG549 2023,Papeterie,Agendas,Bic,9.55,Entrée
+354,Bosch Appliance OJ573,Maison & Cuisine,Petit électroménager,Bosch,789.53,Premium
+355,Home Accessory OZ220,Maison & Cuisine,Accessoires maison,Dyson,247.28,Haut
+356,Fujifilm Action Cam GV604 5K,Photo & Caméra,Caméras,Fujifilm,1709.01,Premium
+357,Album: EE316,Musique,CD,Universal,48.44,Entrée
+358,Belkin Refurbished Phone FK803 360GB,Téléphonie,Téléphones reconditionnés,Belkin,1626.76,Premium
+359,Pop/Rock: ZC618,Musique,Pop/Rock,EMI,43.02,Entrée
+360,Nikon Action Cam OJ911 4K60,Photo & Caméra,Caméras,Nikon,2146.25,Premium
+361,OnePlus Case LA471,Téléphonie,Accessoires,OnePlus,1579.66,Premium
+362,TCL Home Cinema FU721,TV & Vidéo,Home cinéma,TCL,1003.23,Premium
+363,Blu-ray: YY198,Films & Séries,Blu-ray,Disney,56.84,Milieu
+364,Sony Console BM135,Jeux vidéo,Consoles,Sony,239.67,Haut
+365,Pop/Rock: ZS140,Musique,Pop/Rock,Warner,11.05,Entrée
+366,Google Smartphone GV765 180GB,Téléphonie,Smartphones,Google,518.84,Premium
+367,BD: TV483 Tome 4,Livres,BD & Manga,Pocket,53.82,Milieu
+368,Xiaomi Smartphone AU200 373GB,Téléphonie,Smartphones,Xiaomi,311.46,Haut
+369,SteelSeries Console MA580,Jeux vidéo,Consoles,SteelSeries,17.75,Entrée
+370,Sennheiser Speaker JZ874 ANC,Audio,Enceintes Bluetooth,Sennheiser,74.34,Milieu
+371,Game YM215 Edition,Jeux vidéo,Jeux,Microsoft,597.51,Premium
+372,Pen Stabilo SA143,Papeterie,Stylos,Stabilo,5.18,Entrée
+373,Canon Action Cam YU822 Stabilized,Photo & Caméra,Caméras,Canon,3733.88,Premium
+374,Microsoft Notebook VD313 i5/14GB,Informatique,PC portables,Microsoft,1961.26,Premium
+375,Home Accessory PD936,Maison & Cuisine,Accessoires maison,Dyson,712.34,Premium
+376,Book: OV704 (Tech),Livres,Science & Tech,Gallimard,15.15,Entrée
+377,Moulinex Kitchen Tool XL932,Maison & Cuisine,Cuisine,Moulinex,589.76,Premium
+378,Microsoft Tablet FF770 168GB,Informatique,Tablettes,Microsoft,651.94,Premium
+379,"Asus Monitor KC813 43"" 4K",Informatique,Moniteurs,Asus,558.12,Premium
+380,Bosch Cleaning SP734,Maison & Cuisine,Entretien,Bosch,283.91,Haut
+381,Tefal Cleaning YI439,Maison & Cuisine,Entretien,Tefal,428.92,Haut
+382,Vinyl: FN825,Musique,Vinyles,Warner,21.66,Entrée
+383,Roman: VR457,Livres,Romans,Flammarion,33.44,Entrée
+384,Notebook XX387 A4,Papeterie,Cahiers,Stabilo,31.78,Entrée
+385,SteelSeries Console ZL129,Jeux vidéo,Consoles,SteelSeries,263.23,Haut
+386,Sennheiser Headphones CR972 BT 5.2,Audio,Casques,Sennheiser,497.38,Haut
+387,Bosch Cleaning YK429,Maison & Cuisine,Entretien,Bosch,564.05,Premium
+388,Dyson Kitchen Tool UI212,Maison & Cuisine,Cuisine,Dyson,734.17,Premium
+389,Manual: DL761,Livres,Scolaire,Flammarion,59.12,Milieu
+390,Manual: LU803,Livres,Scolaire,Albin Michel,25.95,Entrée
+391,Book: QB105 (Tech),Livres,Science & Tech,Flammarion,25.65,Entrée
+392,Marshall Turntable ZU106,Audio,Platines vinyles,Marshall,342.95,Haut
+393,School Supply ZL533,Papeterie,Fournitures scolaires,Clairefontaine,33.94,Entrée
+394,School Supply PH501,Papeterie,Fournitures scolaires,Oxford,33.65,Entrée
+395,Agenda RG373 2023,Papeterie,Agendas,Clairefontaine,7.74,Entrée
+396,Fujifilm Tripod IR491,Photo & Caméra,Accessoires photo,Fujifilm,1701.11,Premium
+397,Yamaha Speaker GN735 BT 5.2,Audio,Enceintes Bluetooth,Yamaha,1263.14,Premium
+398,"Acer Monitor BJ322 75"" 4K",Informatique,Moniteurs,Acer,1489.4,Premium
+399,Agenda CD227 2023,Papeterie,Agendas,Stabilo,3.08,Entrée
+400,Manga: OQ989 Vol.12,Livres,BD & Manga,Pocket,49.82,Entrée
+401,Samsung Tablet PH662 195GB,Informatique,Tablettes,Samsung,767.92,Premium
+402,Xiaomi Refurbished Phone BF864 409GB,Téléphonie,Téléphones reconditionnés,Xiaomi,1337.62,Premium
+403,Fujifilm SD Card Plus,Photo & Caméra,Accessoires photo,Fujifilm,921.07,Premium
+404,Philips Projector FM528 Standard,TV & Vidéo,Vidéoprojecteurs,Philips,2938.72,Premium
+405,Game WG700 Edition,Jeux vidéo,Jeux,SteelSeries,706.81,Premium
+406,Sony TV Box WT925,TV & Vidéo,Streaming & Box TV,Sony,1007.71,Premium
+407,SteelSeries Controller YU707,Jeux vidéo,Manettes,SteelSeries,494.52,Haut
+408,Fujifilm Tripod XG244,Photo & Caméra,Accessoires photo,Fujifilm,1880.41,Premium
+409,Fujifilm SD Card Plus,Photo & Caméra,Accessoires photo,Fujifilm,1426.62,Premium
+410,Sony Home Cinema IC459,TV & Vidéo,Home cinéma,Sony,1963.3,Premium
+411,4K UHD: RO262,Films & Séries,4K UHD,Disney,32.3,Entrée
+412,GoPro Lens 50mm f/1.4,Photo & Caméra,Objectifs,GoPro,3383.33,Premium
+413,Moulinex Appliance XN511,Maison & Cuisine,Petit électroménager,Moulinex,244.3,Haut
+414,"TCL TV 50"" QLED",TV & Vidéo,Téléviseurs,TCL,73.48,Milieu
+415,DVD: GT977,Films & Séries,DVD,Universal,28.03,Entrée
+416,Notebook KA440 A4,Papeterie,Cahiers,Oxford,31.36,Entrée
+417,Tefal Cleaning KU678,Maison & Cuisine,Entretien,Tefal,265.84,Haut
+418,Classical: QB183,Musique,Classique,Warner,48.06,Entrée
+419,Notebook KU967 A5,Papeterie,Cahiers,Bic,4.27,Entrée
+420,JBL Headphones IP599 BT 5.2,Audio,Casques,JBL,799.95,Premium
+421,BD: TL335 Tome 5,Livres,BD & Manga,Albin Michel,31.05,Entrée
+422,Philips Cleaning CA635,Maison & Cuisine,Entretien,Philips,649.07,Premium
+423,Jazz: WS695,Musique,Jazz,EMI,36.69,Entrée
+424,Belkin Case TC724,Téléphonie,Accessoires,Belkin,1268.11,Premium
+425,Manga: SR860 Vol.19,Livres,BD & Manga,Albin Michel,50.55,Milieu
+426,Pop/Rock: DL142,Musique,Pop/Rock,Warner,31.46,Entrée
+427,Pop/Rock: WT428,Musique,Pop/Rock,Warner,26.35,Entrée
+428,Sony SD Card Pro,Photo & Caméra,Accessoires photo,Sony,3250.93,Premium
+429,Samsung Fitness Tracker LY837,Téléphonie,Objets connectés,Samsung,958.25,Premium
+430,Manga: UD349 Vol.10,Livres,BD & Manga,Pocket,5.99,Entrée
+431,Bosch Kitchen Tool MC422,Maison & Cuisine,Cuisine,Bosch,75.57,Milieu
+432,Jazz: UP464,Musique,Jazz,Warner,11.52,Entrée
+433,Vinyl: SD195,Musique,Vinyles,Sony Music,8.77,Entrée
+434,Lenovo SSD 512GB,Informatique,Stockage,Lenovo,396.31,Haut
+435,"Philips TV 32"" OLED",TV & Vidéo,Téléviseurs,Philips,932.66,Premium
+436,Manga: SH402 Vol.15,Livres,BD & Manga,Albin Michel,22.99,Entrée
+437,Sony Controller VO869,Jeux vidéo,Manettes,Sony,627.6,Premium
+438,"HP Monitor FD186 65"" 4K",Informatique,Moniteurs,HP,749.43,Premium
+439,Home Accessory TT723,Maison & Cuisine,Accessoires maison,Tefal,538.05,Premium
+440,Pen Bic WG607,Papeterie,Stylos,Bic,21.6,Entrée
+441,Panasonic Home Cinema LT242,TV & Vidéo,Home cinéma,Panasonic,1845.49,Premium
+442,Panasonic Home Cinema XF918,TV & Vidéo,Home cinéma,Panasonic,415.69,Haut
+443,Sony Turntable OD115,Audio,Platines vinyles,Sony,257.09,Haut
+444,Home Accessory ND166,Maison & Cuisine,Accessoires maison,Philips,682.7,Premium
+445,Moulinex Kitchen Tool SU146,Maison & Cuisine,Cuisine,Moulinex,637.98,Premium
+446,GoPro Tripod RJ859,Photo & Caméra,Accessoires photo,GoPro,2827.98,Premium
+447,Panasonic Projector GU682 Standard,TV & Vidéo,Vidéoprojecteurs,Panasonic,2148.24,Premium
+448,Manual: AC659,Livres,Scolaire,Hachette,29.26,Entrée
+449,Blu-ray: BS704,Films & Séries,Blu-ray,Universal,72.77,Milieu
+450,DVD: OM530,Films & Séries,DVD,Warner,75.98,Milieu
+451,Xiaomi Smartwatch MX417,Téléphonie,Objets connectés,Xiaomi,1537.81,Premium
+452,Bosch Cleaning TB601,Maison & Cuisine,Entretien,Bosch,600.72,Premium
+453,Anker Charger Plus,Téléphonie,Accessoires,Anker,1312.33,Premium
+454,Anker Smartphone KU324 342GB,Téléphonie,Smartphones,Anker,198.96,Milieu
+455,Blu-ray: SL501,Films & Séries,Blu-ray,StudioCanal,61.36,Milieu
+456,Dell Desktop YH391 i7/24GB,Informatique,PC fixes,Dell,2427.48,Premium
+457,Sony Controller SC416,Jeux vidéo,Manettes,Sony,603.66,Premium
+458,Nikon Action Cam ZO711 5K,Photo & Caméra,Caméras,Nikon,968.22,Premium
+459,Tefal Kitchen Tool IU246,Maison & Cuisine,Cuisine,Tefal,489.86,Haut
+460,Asus Router GD462 Plus,Informatique,Réseau,Asus,1900.27,Premium
+461,Dell Desktop RG633 Ryzen 7/25GB,Informatique,PC fixes,Dell,654.58,Premium
+462,Roman: XI226,Livres,Romans,Albin Michel,30.1,Entrée
+463,Box Set: YT226,Films & Séries,Coffrets,Warner,28.0,Entrée
+464,JBL Turntable HX708,Audio,Platines vinyles,JBL,303.72,Haut
+465,Nikon Lens 50mm f/1.4,Photo & Caméra,Objectifs,Nikon,1122.2,Premium
+466,DVD: WM473,Films & Séries,DVD,Warner,59.52,Milieu
+467,Game GT476 Edition,Jeux vidéo,Jeux,Nintendo,259.3,Haut
+468,Moulinex Kitchen Tool IW752,Maison & Cuisine,Cuisine,Moulinex,798.5,Premium
+469,Moulinex Kitchen Tool XU891,Maison & Cuisine,Cuisine,Moulinex,577.29,Premium
+470,Manga: RP225 Vol.19,Livres,BD & Manga,Gallimard,52.39,Milieu
+471,Anker Fitness Tracker IR815,Téléphonie,Objets connectés,Anker,1134.26,Premium
+472,Marshall Turntable YP470,Audio,Platines vinyles,Marshall,96.93,Milieu
+473,Belkin Refurbished Phone EN717 125GB,Téléphonie,Téléphones reconditionnés,Belkin,1462.51,Premium
+474,"Apple Monitor NW665 50"" FHD",Informatique,Moniteurs,Apple,1094.43,Premium
+475,Classical: ON638,Musique,Classique,EMI,8.37,Entrée
+476,Philips Cleaning EK314,Maison & Cuisine,Entretien,Philips,704.88,Premium
+477,School Supply DV412,Papeterie,Fournitures scolaires,Clairefontaine,39.19,Entrée
+478,Nikon Tripod LE285,Photo & Caméra,Accessoires photo,Nikon,35.28,Entrée
+479,Jazz: JO359,Musique,Jazz,Sony Music,48.34,Entrée
+480,Nintendo Controller XW527,Jeux vidéo,Manettes,Nintendo,703.41,Premium
+481,Samsung PowerBank Pro,Téléphonie,Accessoires,Samsung,33.4,Entrée
+482,Vinyl: ZG833,Musique,Vinyles,Warner,31.0,Entrée
+483,Classical: UU572,Musique,Classique,EMI,42.91,Entrée
+484,"Logitech Monitor EV377 55"" QHD",Informatique,Moniteurs,Logitech,909.23,Premium
+485,"Panasonic TV 75"" 4K",TV & Vidéo,Téléviseurs,Panasonic,443.49,Haut
+486,DVD: AI709,Films & Séries,DVD,Disney,62.04,Milieu
+487,Google PowerBank Pro,Téléphonie,Accessoires,Google,71.95,Milieu
+488,Blu-ray: AZ183,Films & Séries,Blu-ray,Universal,66.44,Milieu
+489,Sony Action Cam OE134 4K60,Photo & Caméra,Caméras,Sony,3330.37,Premium
+490,"Samsung TV 65"" OLED",TV & Vidéo,Téléviseurs,Samsung,217.4,Haut
+491,HP Router DV352 Pro,Informatique,Réseau,HP,2267.5,Premium
+492,Bosch Appliance PJ661,Maison & Cuisine,Petit électroménager,Bosch,664.83,Premium
+493,"Samsung Monitor QG893 55"" 4K",Informatique,Moniteurs,Samsung,679.8,Premium
+494,Pop/Rock: XW517,Musique,Pop/Rock,EMI,40.6,Entrée
+495,Apple Charger Pro,Téléphonie,Accessoires,Apple,406.76,Haut
+496,Yamaha Turntable OB214,Audio,Platines vinyles,Yamaha,92.37,Milieu
+497,School Supply UQ572,Papeterie,Fournitures scolaires,Stabilo,25.14,Entrée
+498,Jazz: NF791,Musique,Jazz,Sony Music,24.06,Entrée
+499,Jazz: QE121,Musique,Jazz,Warner,9.17,Entrée
+500,Panasonic Home Cinema RU270,TV & Vidéo,Home cinéma,Panasonic,2793.94,Premium
+501,Home Accessory SH220,Maison & Cuisine,Accessoires maison,Philips,71.21,Milieu
+502,"Asus Monitor SU289 43"" QHD",Informatique,Moniteurs,Asus,1506.68,Premium
+503,Sony Headphones EB778 Hi-Res,Audio,Casques,Sony,245.48,Haut
+504,"Philips TV 65"" 4K",TV & Vidéo,Téléviseurs,Philips,777.25,Premium
+505,4K UHD: YK660,Films & Séries,4K UHD,Universal,35.5,Entrée
+506,Nikon Tripod GJ449,Photo & Caméra,Accessoires photo,Nikon,2148.22,Premium
+507,GoPro Lens 35mm f/1.8,Photo & Caméra,Objectifs,GoPro,739.58,Premium
+508,Canon Lens 35mm f/1.8,Photo & Caméra,Objectifs,Canon,507.28,Premium
+509,Sennheiser Headphones XP109 ANC,Audio,Casques,Sennheiser,1012.45,Premium
+510,Apple Router RU424 Standard,Informatique,Réseau,Apple,1802.06,Premium
+511,School Supply AJ519,Papeterie,Fournitures scolaires,Clairefontaine,5.44,Entrée
+512,Roman: QG872,Livres,Romans,Gallimard,6.68,Entrée
+513,Album: EK172,Musique,CD,Universal,33.91,Entrée
+514,Agenda GA248 2024,Papeterie,Agendas,Clairefontaine,6.27,Entrée
+515,Huawei PowerBank Plus,Téléphonie,Accessoires,Huawei,1627.73,Premium
+516,Canon Tripod VH549,Photo & Caméra,Accessoires photo,Canon,664.36,Premium
+517,Google Smartphone OP552 345GB,Téléphonie,Smartphones,Google,1147.78,Premium
+518,Classical: YI104,Musique,Classique,Sony Music,16.28,Entrée
+519,Jazz: ZH380,Musique,Jazz,Sony Music,24.09,Entrée
+520,Yamaha Turntable FB987,Audio,Platines vinyles,Yamaha,828.98,Premium
+521,Home Accessory LP480,Maison & Cuisine,Accessoires maison,Bosch,368.08,Haut
+522,Pop/Rock: KX782,Musique,Pop/Rock,Warner,43.82,Entrée
+523,Game FN281 Edition,Jeux vidéo,Jeux,Sony,372.46,Haut
+524,School Supply PQ774,Papeterie,Fournitures scolaires,Bic,15.72,Entrée
+525,DVD: EN262,Films & Séries,DVD,Warner,60.94,Milieu
+526,Notebook UJ176 A4,Papeterie,Cahiers,Bic,20.17,Entrée
+527,Jazz: BN550,Musique,Jazz,Universal,9.88,Entrée
+528,Microsoft Webcam LQ363,Informatique,Périphériques,Microsoft,2104.89,Premium
+529,Sony Projector LF767 Pro,TV & Vidéo,Vidéoprojecteurs,Sony,84.65,Milieu
+530,Sony TV Box JW902,TV & Vidéo,Streaming & Box TV,Sony,45.15,Entrée
+531,Belkin Smartwatch NO385,Téléphonie,Objets connectés,Belkin,1002.28,Premium
+532,Marshall Turntable PE196,Audio,Platines vinyles,Marshall,1438.78,Premium
+533,Xiaomi Case HP990,Téléphonie,Accessoires,Xiaomi,21.16,Entrée
+534,Pop/Rock: LQ218,Musique,Pop/Rock,Warner,48.13,Entrée
+535,GoPro Action Cam CJ986 Stabilized,Photo & Caméra,Caméras,GoPro,2261.38,Premium
+536,Manual: NB529,Livres,Scolaire,Glénat,7.36,Entrée
+537,OnePlus Charger Pro,Téléphonie,Accessoires,OnePlus,827.5,Premium
+538,DVD: RV606,Films & Séries,DVD,Universal,9.6,Entrée
+539,Yamaha Hi-Fi System DB125,Audio,Hi-Fi,Yamaha,47.85,Entrée
+540,Sony SD Card Pro,Photo & Caméra,Accessoires photo,Sony,73.97,Milieu
+541,4K UHD: ZJ172,Films & Séries,4K UHD,Universal,42.28,Entrée
+542,Marshall Turntable FN930,Audio,Platines vinyles,Marshall,1416.96,Premium
+543,Manga: QK334 Vol.9,Livres,BD & Manga,Pocket,29.07,Entrée
+544,Sony Controller XB494,Jeux vidéo,Manettes,Sony,49.5,Entrée
+545,Bosch Kitchen Tool FE223,Maison & Cuisine,Cuisine,Bosch,738.47,Premium
+546,Home Accessory PZ683,Maison & Cuisine,Accessoires maison,Dyson,493.3,Haut
+547,Box Set: TZ485,Films & Séries,Coffrets,Universal,30.34,Entrée
+548,Razer Controller OI217,Jeux vidéo,Manettes,Razer,216.3,Haut
+549,Acer Tablet GD816 169GB,Informatique,Tablettes,Acer,189.14,Milieu
+550,Notebook EV681 A5,Papeterie,Cahiers,Clairefontaine,25.5,Entrée
+551,Bosch Cleaning SB584,Maison & Cuisine,Entretien,Bosch,844.45,Premium
+552,School Supply KW421,Papeterie,Fournitures scolaires,Stabilo,38.83,Entrée
+553,Book: CM450 (Tech),Livres,Science & Tech,Glénat,52.72,Milieu
+554,"LG TV 65"" 4K",TV & Vidéo,Téléviseurs,LG,1020.81,Premium
+555,Seagate Router ZI157 Pro,Informatique,Réseau,Seagate,775.47,Premium
+556,Notebook YD377 A4,Papeterie,Cahiers,Clairefontaine,4.46,Entrée
+557,LG TV Box OX247,TV & Vidéo,Streaming & Box TV,LG,456.56,Haut
+558,Notebook FY780 96p,Papeterie,Cahiers,Stabilo,34.03,Entrée
+559,DVD: XA753,Films & Séries,DVD,Disney,61.72,Milieu
+560,JBL Speaker AM957 BT 5.2,Audio,Enceintes Bluetooth,JBL,138.31,Milieu
+561,Pop/Rock: RI405,Musique,Pop/Rock,EMI,44.06,Entrée
+562,Belkin Smartphone TE146 176GB,Téléphonie,Smartphones,Belkin,202.86,Haut
+563,Bose Headphones ER405 ANC,Audio,Casques,Bose,1040.68,Premium
+564,Asus Webcam RZ476,Informatique,Périphériques,Asus,2386.57,Premium
+565,Anker Smartphone WW772 448GB,Téléphonie,Smartphones,Anker,1729.29,Premium
+566,Razer Console YZ551,Jeux vidéo,Consoles,Razer,505.98,Premium
+567,Agenda FN753 2024,Papeterie,Agendas,Clairefontaine,33.41,Entrée
+568,OnePlus Smartphone NL267 249GB,Téléphonie,Smartphones,OnePlus,448.78,Haut
+569,Home Accessory IR517,Maison & Cuisine,Accessoires maison,Dyson,11.21,Entrée
+570,Roman: IL885,Livres,Romans,Gallimard,22.51,Entrée
+571,Philips Kitchen Tool MD547,Maison & Cuisine,Cuisine,Philips,686.76,Premium
+572,4K UHD: AX307,Films & Séries,4K UHD,Warner,55.86,Milieu
+573,"TCL TV 55"" QLED",TV & Vidéo,Téléviseurs,TCL,2817.0,Premium
+574,Classical: UK106,Musique,Classique,Universal,38.21,Entrée
+575,LG TV Box JQ102,TV & Vidéo,Streaming & Box TV,LG,2381.66,Premium
+576,Canon Camera CF939 Full Frame,Photo & Caméra,Appareils photo,Canon,262.92,Haut
+577,Sennheiser Hi-Fi System XV896,Audio,Hi-Fi,Sennheiser,710.43,Premium
+578,Philips Projector XF554 Plus,TV & Vidéo,Vidéoprojecteurs,Philips,3293.19,Premium
+579,Notebook WG581 A4,Papeterie,Cahiers,Bic,36.1,Entrée
+580,Box Set: UY400,Films & Séries,Coffrets,Disney,13.01,Entrée
+581,Sony Controller GK812,Jeux vidéo,Manettes,Sony,437.47,Haut
+582,Sennheiser Speaker QY486 ANC,Audio,Enceintes Bluetooth,Sennheiser,115.4,Milieu
+583,Sony TV Box VS165,TV & Vidéo,Streaming & Box TV,Sony,128.54,Milieu
+584,Home Accessory KC596,Maison & Cuisine,Accessoires maison,Tefal,718.93,Premium
+585,Dell Notebook SO125 i5/25GB,Informatique,PC portables,Dell,238.28,Haut
+586,Agenda ES232 2024,Papeterie,Agendas,Oxford,13.02,Entrée
+587,Game WX984 Edition,Jeux vidéo,Jeux,SteelSeries,242.69,Haut
+588,OnePlus Smartphone HJ294 371GB,Téléphonie,Smartphones,OnePlus,583.98,Premium
+589,Nikon Action Cam AL850 4K60,Photo & Caméra,Caméras,Nikon,3236.63,Premium
+590,Pen Oxford UV981,Papeterie,Stylos,Oxford,2.24,Entrée
+591,TCL TV Box XV973,TV & Vidéo,Streaming & Box TV,TCL,2363.88,Premium
+592,Samsung Fitness Tracker BB261,Téléphonie,Objets connectés,Samsung,1068.59,Premium
+593,Bose Turntable JU285,Audio,Platines vinyles,Bose,221.3,Haut
+594,Classical: OU716,Musique,Classique,Sony Music,12.2,Entrée
+595,Manga: XR819 Vol.19,Livres,BD & Manga,Pocket,43.77,Entrée
+596,Manual: RV561,Livres,Scolaire,Flammarion,38.44,Entrée
+597,Manual: UP154,Livres,Scolaire,Flammarion,6.76,Entrée
+598,JBL Speaker GW480 Hi-Res,Audio,Enceintes Bluetooth,JBL,250.14,Haut
+599,Sony Tripod PB778,Photo & Caméra,Accessoires photo,Sony,839.49,Premium
+600,Game JB825 Edition,Jeux vidéo,Jeux,SteelSeries,708.71,Premium
+601,Box Set: WB808,Films & Séries,Coffrets,Universal,62.48,Milieu
+602,Logitech Notebook AK239 Ryzen 7/15GB,Informatique,PC portables,Logitech,991.6,Premium
+603,Classical: XJ210,Musique,Classique,EMI,20.05,Entrée
+604,Roman: DX469,Livres,Romans,Pocket,40.08,Entrée
+605,Xiaomi Refurbished Phone IL298 449GB,Téléphonie,Téléphones reconditionnés,Xiaomi,1601.66,Premium
+606,Book: XF619 (Tech),Livres,Science & Tech,Pocket,22.31,Entrée
+607,Fujifilm Camera AZ148 24MP,Photo & Caméra,Appareils photo,Fujifilm,480.31,Haut
+608,Roman: JH756,Livres,Romans,Pocket,41.82,Entrée
+609,Belkin Charger Plus,Téléphonie,Accessoires,Belkin,1235.11,Premium
+610,"Philips TV 32"" 4K",TV & Vidéo,Téléviseurs,Philips,2903.96,Premium
+611,Sony Controller TF730,Jeux vidéo,Manettes,Sony,445.35,Haut
+612,OnePlus Smartwatch ZY299,Téléphonie,Objets connectés,OnePlus,881.31,Premium
+613,Belkin Fitness Tracker FN272,Téléphonie,Objets connectés,Belkin,804.75,Premium
+614,Sony Projector MV501 Pro,TV & Vidéo,Vidéoprojecteurs,Sony,1756.15,Premium
+615,Samsung Laptop XJ149 i5/22GB,Informatique,PC portables,Samsung,1172.83,Premium
+616,Google Refurbished Phone YF315 423GB,Téléphonie,Téléphones reconditionnés,Google,706.75,Premium
+617,School Supply WF420,Papeterie,Fournitures scolaires,Stabilo,30.33,Entrée
+618,JBL Speaker VY208 ANC,Audio,Enceintes Bluetooth,JBL,451.88,Haut
+619,Sony Turntable GI275,Audio,Platines vinyles,Sony,365.23,Haut
+620,Classical: LP936,Musique,Classique,Sony Music,16.27,Entrée
+621,Sony Action Cam KR398 4K60,Photo & Caméra,Caméras,Sony,3556.25,Premium
+622,Lenovo Tablet FE645 202GB,Informatique,Tablettes,Lenovo,53.5,Milieu
+623,Pen Stabilo HD421,Papeterie,Stylos,Stabilo,37.99,Entrée
+624,Roman: CX894,Livres,Romans,Pocket,32.33,Entrée
+625,Logitech SSD 1024GB,Informatique,Stockage,Logitech,1430.66,Premium
+626,Roman: ZL764,Livres,Romans,Hachette,33.22,Entrée
+627,Pen Bic SA454,Papeterie,Stylos,Bic,26.38,Entrée
+628,GoPro Camera SL311 24MP,Photo & Caméra,Appareils photo,GoPro,2512.28,Premium
+629,Philips Cleaning CX797,Maison & Cuisine,Entretien,Philips,354.32,Haut
+630,Vinyl: NJ629,Musique,Vinyles,Warner,15.04,Entrée
+631,BD: QQ778 Tome 16,Livres,BD & Manga,Albin Michel,45.36,Entrée
+632,Moulinex Cleaning YL804,Maison & Cuisine,Entretien,Moulinex,734.17,Premium
+633,Yamaha Speaker ZJ398 BT 5.2,Audio,Enceintes Bluetooth,Yamaha,1396.61,Premium
+634,Pen Clairefontaine VC875,Papeterie,Stylos,Clairefontaine,13.09,Entrée
+635,Bose Headphones MD542 BT 5.2,Audio,Casques,Bose,1386.59,Premium
+636,School Supply CC502,Papeterie,Fournitures scolaires,Oxford,28.83,Entrée
+637,OnePlus Fitness Tracker SZ885,Téléphonie,Objets connectés,OnePlus,129.57,Milieu
+638,Book: NM514 (Tech),Livres,Science & Tech,Hachette,42.93,Entrée
+639,Panasonic Projector OH721 Pro,TV & Vidéo,Vidéoprojecteurs,Panasonic,2785.48,Premium
+640,Microsoft Laptop FJ953 i5/12GB,Informatique,PC portables,Microsoft,515.49,Premium
+641,Samsung Webcam XA985,Informatique,Périphériques,Samsung,2389.54,Premium
+642,HP Router SW126 Plus,Informatique,Réseau,HP,880.07,Premium
+643,Apple Smartwatch EE910,Téléphonie,Objets connectés,Apple,1636.62,Premium
+644,Album: CH415,Musique,CD,Sony Music,25.39,Entrée
+645,Blu-ray: YQ401,Films & Séries,Blu-ray,StudioCanal,79.87,Milieu
+646,Bosch Kitchen Tool OD153,Maison & Cuisine,Cuisine,Bosch,182.37,Milieu
+647,DVD: ZL739,Films & Séries,DVD,Universal,29.83,Entrée
+648,Pen Clairefontaine TG932,Papeterie,Stylos,Clairefontaine,36.61,Entrée
+649,Acer Router DK638 Standard,Informatique,Réseau,Acer,853.59,Premium
+650,Tefal Appliance IN716,Maison & Cuisine,Petit électroménager,Tefal,675.45,Premium
+651,Book: LQ130 (Art),Livres,Arts & Culture,Albin Michel,25.73,Entrée
+652,Book: XE893 (Art),Livres,Arts & Culture,Gallimard,14.47,Entrée
+653,OnePlus Refurbished Phone BV573 346GB,Téléphonie,Téléphones reconditionnés,OnePlus,527.29,Premium
+654,Book: FA693 (Art),Livres,Arts & Culture,Glénat,49.25,Entrée
+655,Microsoft Gift Card 100€,Jeux vidéo,Cartes prépayées,Microsoft,699.46,Premium
+656,GoPro Tripod IQ439,Photo & Caméra,Accessoires photo,GoPro,2588.96,Premium
+657,Pop/Rock: AP644,Musique,Pop/Rock,Sony Music,21.22,Entrée
+658,SteelSeries Gift Card 100€,Jeux vidéo,Cartes prépayées,SteelSeries,798.02,Premium
+659,Home Accessory XU762,Maison & Cuisine,Accessoires maison,Philips,409.9,Haut
+660,Google Smartphone CH542 402GB,Téléphonie,Smartphones,Google,434.02,Haut
+661,Dyson Cleaning LT521,Maison & Cuisine,Entretien,Dyson,586.48,Premium
+662,JBL Amplifier GR254,Audio,Hi-Fi,JBL,119.85,Milieu
+663,DVD: TL752,Films & Séries,DVD,StudioCanal,67.91,Milieu
+664,Philips Cleaning OH976,Maison & Cuisine,Entretien,Philips,850.1,Premium
+665,Box Set: XO378,Films & Séries,Coffrets,Disney,9.71,Entrée
+666,Sony Home Cinema EW125,TV & Vidéo,Home cinéma,Sony,1495.13,Premium
+667,School Supply OR584,Papeterie,Fournitures scolaires,Oxford,14.15,Entrée
+668,Book: XU690 (Tech),Livres,Science & Tech,Gallimard,15.39,Entrée
+669,Book: RB669 (Art),Livres,Arts & Culture,Hachette,47.7,Entrée
+670,Apple Mouse QK973,Informatique,Périphériques,Apple,944.37,Premium
+671,Samsung Mouse AX860,Informatique,Périphériques,Samsung,851.57,Premium
+672,Lenovo Desktop XQ988 Ryzen 5/13GB,Informatique,PC fixes,Lenovo,1891.3,Premium
+673,LG Home Cinema NR943,TV & Vidéo,Home cinéma,LG,1177.08,Premium
+674,Philips Kitchen Tool FJ566,Maison & Cuisine,Cuisine,Philips,147.79,Milieu
+675,Vinyl: QQ849,Musique,Vinyles,EMI,9.73,Entrée
+676,Book: XX612 (Tech),Livres,Science & Tech,Flammarion,19.96,Entrée
+677,Samsung TV Box UM800,TV & Vidéo,Streaming & Box TV,Samsung,851.08,Premium
+678,Book: II457 (Tech),Livres,Science & Tech,Hachette,44.51,Entrée
+679,Agenda CP282 2023,Papeterie,Agendas,Clairefontaine,18.2,Entrée
+680,Manual: XX742,Livres,Scolaire,Glénat,56.46,Milieu
+681,Blu-ray: YW326,Films & Séries,Blu-ray,Warner,75.36,Milieu
+682,TCL Projector NM201 Plus,TV & Vidéo,Vidéoprojecteurs,TCL,2001.22,Premium
+683,Album: XA197,Musique,CD,Sony Music,21.51,Entrée
+684,Yamaha Speaker RS786 BT 5.2,Audio,Enceintes Bluetooth,Yamaha,1387.65,Premium
+685,Sony Controller RI181,Jeux vidéo,Manettes,Sony,154.23,Milieu
+686,Apple Router QP704 Pro,Informatique,Réseau,Apple,362.77,Haut
+687,Manga: LL473 Vol.5,Livres,BD & Manga,Gallimard,58.13,Milieu
+688,"Microsoft Monitor RK378 65"" QHD",Informatique,Moniteurs,Microsoft,1163.36,Premium
+689,Sony Turntable IN482,Audio,Platines vinyles,Sony,652.45,Premium
+690,JBL Speaker FP997 BT 5.2,Audio,Enceintes Bluetooth,JBL,332.74,Haut
+691,Sony Speaker LR134 ANC,Audio,Enceintes Bluetooth,Sony,464.73,Haut
+692,Roman: BP489,Livres,Romans,Hachette,22.16,Entrée
+693,Pop/Rock: NK602,Musique,Pop/Rock,EMI,47.04,Entrée
+694,Anker Refurbished Phone EG437 390GB,Téléphonie,Téléphones reconditionnés,Anker,433.12,Haut
+695,Panasonic Home Cinema LS964,TV & Vidéo,Home cinéma,Panasonic,563.68,Premium
+696,Samsung Router BH719 Standard,Informatique,Réseau,Samsung,1631.02,Premium
+697,Album: AB428,Musique,CD,Warner,16.85,Entrée
+698,Microsoft Controller WG708,Jeux vidéo,Manettes,Microsoft,718.99,Premium
+699,DVD: GG935,Films & Séries,DVD,Warner,38.23,Entrée
+700,Sony TV Box OL670,TV & Vidéo,Streaming & Box TV,Sony,3370.66,Premium
+701,Sony TV Box UM382,TV & Vidéo,Streaming & Box TV,Sony,2012.97,Premium
+702,Razer Gift Card 25€,Jeux vidéo,Cartes prépayées,Razer,101.41,Milieu
+703,Book: XA147 (Art),Livres,Arts & Culture,Pocket,58.92,Milieu
+704,Book: OE488 (Tech),Livres,Science & Tech,Albin Michel,18.55,Entrée
+705,Moulinex Appliance YU724,Maison & Cuisine,Petit électroménager,Moulinex,241.68,Haut
+706,Yamaha Speaker PP208 Hi-Res,Audio,Enceintes Bluetooth,Yamaha,538.27,Premium
+707,GoPro Tripod FN830,Photo & Caméra,Accessoires photo,GoPro,3204.45,Premium
+708,Fujifilm Lens 50mm f/1.4,Photo & Caméra,Objectifs,Fujifilm,1402.77,Premium
+709,Blu-ray: TL519,Films & Séries,Blu-ray,StudioCanal,59.47,Milieu
+710,School Supply GK208,Papeterie,Fournitures scolaires,Clairefontaine,31.85,Entrée
+711,SteelSeries Gift Card 100€,Jeux vidéo,Cartes prépayées,SteelSeries,310.45,Haut
+712,Pen Stabilo AB564,Papeterie,Stylos,Stabilo,10.54,Entrée
+713,Blu-ray: QS487,Films & Séries,Blu-ray,StudioCanal,41.87,Entrée
+714,Microsoft Console TY135,Jeux vidéo,Consoles,Microsoft,86.71,Milieu
+715,SteelSeries Console MJ557,Jeux vidéo,Consoles,SteelSeries,783.75,Premium
+716,DVD: IO636,Films & Séries,DVD,Warner,41.06,Entrée
+717,Home Accessory CN851,Maison & Cuisine,Accessoires maison,Dyson,478.34,Haut
+718,Bose Turntable YU535,Audio,Platines vinyles,Bose,662.46,Premium
+719,Home Accessory RF890,Maison & Cuisine,Accessoires maison,Tefal,91.84,Milieu
+720,Logitech Tablet GA637 211GB,Informatique,Tablettes,Logitech,254.12,Haut
+721,Sony Home Cinema JQ301,TV & Vidéo,Home cinéma,Sony,3123.87,Premium
+722,Sony TV Box XO116,TV & Vidéo,Streaming & Box TV,Sony,1925.79,Premium
+723,Sony TV Box ZY747,TV & Vidéo,Streaming & Box TV,Sony,1180.13,Premium
+724,Manga: TY172 Vol.10,Livres,BD & Manga,Glénat,30.63,Entrée
+725,Xiaomi Fitness Tracker GE859,Téléphonie,Objets connectés,Xiaomi,544.29,Premium
+726,Book: PB238 (Tech),Livres,Science & Tech,Flammarion,23.1,Entrée
+727,Sony Hi-Fi System ZW370,Audio,Hi-Fi,Sony,1349.32,Premium
+728,JBL Headphones XZ291 ANC,Audio,Casques,JBL,773.57,Premium
+729,Box Set: MK705,Films & Séries,Coffrets,StudioCanal,76.29,Milieu
+730,Box Set: PM281,Films & Séries,Coffrets,Universal,18.15,Entrée
+731,Razer Controller EV200,Jeux vidéo,Manettes,Razer,375.2,Haut
+732,Anker Refurbished Phone BN774 411GB,Téléphonie,Téléphones reconditionnés,Anker,1135.35,Premium
+733,Book: AW755 (Art),Livres,Arts & Culture,Pocket,54.87,Milieu
+734,Book: BB884 (Art),Livres,Arts & Culture,Albin Michel,10.3,Entrée
+735,Canon Lens 24-70mm f/2.8,Photo & Caméra,Objectifs,Canon,3619.37,Premium
+736,Vinyl: IL619,Musique,Vinyles,Universal,41.62,Entrée
+737,Asus Laptop EM124 Ryzen 7/19GB,Informatique,PC portables,Asus,48.6,Entrée
+738,Acer Webcam XB195,Informatique,Périphériques,Acer,2017.75,Premium
+739,Huawei Smartphone ED790 87GB,Téléphonie,Smartphones,Huawei,809.93,Premium
+740,Sennheiser Headphones DX856 ANC,Audio,Casques,Sennheiser,699.91,Premium
+741,Acer Desktop OV818 Ryzen 5/28GB,Informatique,PC fixes,Acer,466.26,Haut
+742,Sony Turntable DT129,Audio,Platines vinyles,Sony,1478.53,Premium
+743,Apple Case WA856,Téléphonie,Accessoires,Apple,847.52,Premium
+744,Manual: NB801,Livres,Scolaire,Gallimard,48.47,Entrée
+745,Home Accessory BN132,Maison & Cuisine,Accessoires maison,Philips,243.38,Haut
+746,Notebook RK178 96p,Papeterie,Cahiers,Bic,4.19,Entrée
+747,School Supply PK670,Papeterie,Fournitures scolaires,Bic,9.65,Entrée
+748,Yamaha Turntable WR472,Audio,Platines vinyles,Yamaha,1150.26,Premium
+749,Lenovo Router VC424 Plus,Informatique,Réseau,Lenovo,1979.23,Premium
+750,Razer Controller CC530,Jeux vidéo,Manettes,Razer,647.76,Premium
+751,Marshall Headphones WV349 ANC,Audio,Casques,Marshall,217.33,Haut
+752,Agenda HD924 2025,Papeterie,Agendas,Clairefontaine,37.17,Entrée
+753,Sony Lens 35mm f/1.8,Photo & Caméra,Objectifs,Sony,3732.13,Premium
+754,GoPro Camera KC369 APS-C,Photo & Caméra,Appareils photo,GoPro,814.82,Premium
+755,HP Keyboard ZC591,Informatique,Périphériques,HP,862.34,Premium
+756,TCL Projector KP144 Pro,TV & Vidéo,Vidéoprojecteurs,TCL,1612.74,Premium
+757,Panasonic Projector NM647 Standard,TV & Vidéo,Vidéoprojecteurs,Panasonic,3157.53,Premium
+758,Dyson Cleaning NN907,Maison & Cuisine,Entretien,Dyson,864.49,Premium
+759,Samsung Refurbished Phone KF946 321GB,Téléphonie,Téléphones reconditionnés,Samsung,875.71,Premium
+760,Agenda FK703 2025,Papeterie,Agendas,Clairefontaine,2.07,Entrée
+761,SteelSeries Console JV319,Jeux vidéo,Consoles,SteelSeries,744.07,Premium
+762,Pen Bic YK610,Papeterie,Stylos,Bic,21.18,Entrée
+763,GoPro Lens 35mm f/1.8,Photo & Caméra,Objectifs,GoPro,2583.71,Premium
+764,Sony Tripod DR264,Photo & Caméra,Accessoires photo,Sony,2221.88,Premium
+765,"Samsung TV 65"" OLED",TV & Vidéo,Téléviseurs,Samsung,1281.45,Premium
+766,Panasonic TV Box PJ192,TV & Vidéo,Streaming & Box TV,Panasonic,1844.18,Premium
+767,"Lenovo Monitor PE164 75"" FHD",Informatique,Moniteurs,Lenovo,1115.91,Premium
+768,Manual: SW208,Livres,Scolaire,Pocket,44.08,Entrée
+769,Sony TV Box TS970,TV & Vidéo,Streaming & Box TV,Sony,2802.1,Premium
+770,Roman: HI358,Livres,Romans,Flammarion,8.3,Entrée
+771,Philips Soundbar DG674 Pro,TV & Vidéo,Home cinéma,Philips,1007.59,Premium
+772,Bosch Kitchen Tool IS286,Maison & Cuisine,Cuisine,Bosch,273.99,Haut
+773,Jazz: ID157,Musique,Jazz,Sony Music,35.39,Entrée
+774,Nikon Action Cam WE999 5K,Photo & Caméra,Caméras,Nikon,2846.5,Premium
+775,Roman: HS649,Livres,Romans,Pocket,14.37,Entrée
+776,Bose Turntable KO208,Audio,Platines vinyles,Bose,488.13,Haut
+777,4K UHD: FX764,Films & Séries,4K UHD,Warner,47.92,Entrée
+778,Acer Notebook DJ840 i7/13GB,Informatique,PC portables,Acer,2254.26,Premium
+779,Book: PN127 (Tech),Livres,Science & Tech,Pocket,8.16,Entrée
+780,School Supply SK321,Papeterie,Fournitures scolaires,Oxford,11.8,Entrée
+781,Book: ZZ695 (Art),Livres,Arts & Culture,Albin Michel,39.69,Entrée
+782,Pop/Rock: TW234,Musique,Pop/Rock,Sony Music,47.95,Entrée
+783,Belkin Fitness Tracker VU655,Téléphonie,Objets connectés,Belkin,621.14,Premium
+784,Vinyl: GK987,Musique,Vinyles,Warner,20.32,Entrée
+785,Agenda AB158 2025,Papeterie,Agendas,Clairefontaine,7.03,Entrée
+786,JBL Turntable XA870,Audio,Platines vinyles,JBL,1440.95,Premium
+787,OnePlus Smartphone AI574 158GB,Téléphonie,Smartphones,OnePlus,438.19,Haut
+788,Manual: PI258,Livres,Scolaire,Pocket,18.28,Entrée
+789,Classical: LH806,Musique,Classique,Universal,48.68,Entrée
+790,HP Tablet WP754 136GB,Informatique,Tablettes,HP,2444.27,Premium
+791,Sony TV Box ZK168,TV & Vidéo,Streaming & Box TV,Sony,2414.97,Premium
+792,Pop/Rock: LE996,Musique,Pop/Rock,Warner,20.03,Entrée
+793,Samsung Home Cinema IS838,TV & Vidéo,Home cinéma,Samsung,1848.27,Premium
+794,Sony Headphones YX843 ANC,Audio,Casques,Sony,756.74,Premium
+795,Manual: OH920,Livres,Scolaire,Gallimard,9.09,Entrée
+796,Blu-ray: CP624,Films & Séries,Blu-ray,Disney,28.19,Entrée
+797,Album: IA734,Musique,CD,EMI,11.68,Entrée
+798,Pen Clairefontaine GO724,Papeterie,Stylos,Clairefontaine,6.93,Entrée
+799,4K UHD: CS741,Films & Séries,4K UHD,StudioCanal,75.96,Milieu
+800,Nikon Tripod OK864,Photo & Caméra,Accessoires photo,Nikon,3328.82,Premium
+801,Box Set: IU272,Films & Séries,Coffrets,StudioCanal,48.45,Entrée
+802,Vinyl: MK501,Musique,Vinyles,Warner,21.97,Entrée
+803,Pop/Rock: GN283,Musique,Pop/Rock,Warner,22.75,Entrée
+804,Nintendo Console GJ270,Jeux vidéo,Consoles,Nintendo,25.46,Entrée
+805,Blu-ray: TR355,Films & Séries,Blu-ray,Disney,61.88,Milieu
+806,HP Desktop MP698 i5/30GB,Informatique,PC fixes,HP,1992.05,Premium
+807,"Samsung TV 55"" OLED",TV & Vidéo,Téléviseurs,Samsung,2885.5,Premium
+808,Marshall Turntable GP319,Audio,Platines vinyles,Marshall,701.45,Premium
+809,Nikon Camera RD864 APS-C,Photo & Caméra,Appareils photo,Nikon,1077.3,Premium
+810,4K UHD: MG447,Films & Séries,4K UHD,Universal,56.98,Milieu
+811,Nikon Camera MX259 APS-C,Photo & Caméra,Appareils photo,Nikon,1676.08,Premium
+812,Acer Laptop SY469 Ryzen 7/27GB,Informatique,PC portables,Acer,1909.11,Premium
+813,Game GY791 Edition,Jeux vidéo,Jeux,SteelSeries,493.61,Haut
+814,Home Accessory FY361,Maison & Cuisine,Accessoires maison,Dyson,291.16,Haut
+815,Apple Fitness Tracker JK520,Téléphonie,Objets connectés,Apple,482.29,Haut
+816,Belkin Refurbished Phone TB834 346GB,Téléphonie,Téléphones reconditionnés,Belkin,338.86,Haut
+817,Agenda CE733 2023,Papeterie,Agendas,Clairefontaine,38.06,Entrée
+818,Razer Controller VC116,Jeux vidéo,Manettes,Razer,657.4,Premium
+819,Dyson Kitchen Tool JL297,Maison & Cuisine,Cuisine,Dyson,891.65,Premium
+820,Philips Projector MD757 Pro,TV & Vidéo,Vidéoprojecteurs,Philips,841.12,Premium
+821,Classical: RY417,Musique,Classique,Sony Music,42.14,Entrée
+822,"Lenovo Monitor FL550 65"" QHD",Informatique,Moniteurs,Lenovo,1778.87,Premium
+823,Razer Controller KD547,Jeux vidéo,Manettes,Razer,87.79,Milieu
+824,Moulinex Cleaning DT510,Maison & Cuisine,Entretien,Moulinex,137.0,Milieu
+825,Microsoft Tablet NC475 202GB,Informatique,Tablettes,Microsoft,1352.39,Premium
+826,"Acer Monitor WE344 65"" 4K",Informatique,Moniteurs,Acer,1271.76,Premium
+827,Sony Camera LB527 24MP,Photo & Caméra,Appareils photo,Sony,381.86,Haut
+828,Jazz: NI771,Musique,Jazz,EMI,38.52,Entrée
+829,Anker Smartwatch TH829,Téléphonie,Objets connectés,Anker,1516.55,Premium
+830,Tefal Appliance LD276,Maison & Cuisine,Petit électroménager,Tefal,818.25,Premium
+831,Fujifilm Camera AX375 24MP,Photo & Caméra,Appareils photo,Fujifilm,410.69,Haut
+832,Notebook BK702 A5,Papeterie,Cahiers,Oxford,21.63,Entrée
+833,Panasonic Projector QH611 Pro,TV & Vidéo,Vidéoprojecteurs,Panasonic,2619.47,Premium
+834,Notebook LT939 96p,Papeterie,Cahiers,Bic,16.74,Entrée
+835,Panasonic Soundbar KP404 Standard,TV & Vidéo,Home cinéma,Panasonic,2859.24,Premium
+836,Pen Stabilo XF958,Papeterie,Stylos,Stabilo,34.11,Entrée
+837,Roman: YP473,Livres,Romans,Albin Michel,56.79,Milieu
+838,HP Laptop YU944 Ryzen 7/16GB,Informatique,PC portables,HP,1046.34,Premium
+839,Microsoft Tablet UT557 140GB,Informatique,Tablettes,Microsoft,1119.88,Premium
+840,Sony TV Box BT724,TV & Vidéo,Streaming & Box TV,Sony,1438.42,Premium
+841,Pen Stabilo PC961,Papeterie,Stylos,Stabilo,2.44,Entrée
+842,Box Set: NG808,Films & Séries,Coffrets,StudioCanal,79.99,Milieu
+843,Sony Speaker DA346 BT 5.2,Audio,Enceintes Bluetooth,Sony,451.62,Haut
+844,Classical: CY755,Musique,Classique,Universal,16.54,Entrée
+845,Fujifilm SD Card Standard,Photo & Caméra,Accessoires photo,Fujifilm,179.0,Milieu
+846,"Lenovo Monitor XC969 55"" FHD",Informatique,Moniteurs,Lenovo,1103.48,Premium
+847,Pen Oxford SZ603,Papeterie,Stylos,Oxford,23.54,Entrée
+848,Vinyl: MZ485,Musique,Vinyles,EMI,19.73,Entrée
+849,Home Accessory QH237,Maison & Cuisine,Accessoires maison,Dyson,668.54,Premium
+850,Nintendo Gift Card 100€,Jeux vidéo,Cartes prépayées,Nintendo,653.21,Premium
+851,Box Set: XR567,Films & Séries,Coffrets,Universal,75.6,Milieu
+852,Box Set: PC481,Films & Séries,Coffrets,Universal,51.1,Milieu
+853,Canon Lens 50mm f/1.4,Photo & Caméra,Objectifs,Canon,187.6,Milieu
+854,Moulinex Cleaning SG272,Maison & Cuisine,Entretien,Moulinex,306.4,Haut
+855,SteelSeries Gift Card 100€,Jeux vidéo,Cartes prépayées,SteelSeries,706.99,Premium
+856,Box Set: EV677,Films & Séries,Coffrets,Universal,50.99,Milieu
+857,Bose Speaker MA868 BT 5.2,Audio,Enceintes Bluetooth,Bose,264.26,Haut
+858,Sennheiser Speaker DZ841 BT 5.2,Audio,Enceintes Bluetooth,Sennheiser,1342.26,Premium
+859,Bosch Appliance SJ194,Maison & Cuisine,Petit électroménager,Bosch,455.47,Haut
+860,Bose Amplifier KE178,Audio,Hi-Fi,Bose,744.14,Premium
+861,Anker Smartphone AO624 187GB,Téléphonie,Smartphones,Anker,1768.92,Premium
+862,Sony Hi-Fi System NR296,Audio,Hi-Fi,Sony,1083.21,Premium
+863,Agenda BS838 2024,Papeterie,Agendas,Stabilo,2.55,Entrée
+864,Box Set: MF169,Films & Séries,Coffrets,Disney,37.29,Entrée
+865,Moulinex Appliance PI856,Maison & Cuisine,Petit électroménager,Moulinex,286.28,Haut
+866,HP Tablet EB182 135GB,Informatique,Tablettes,HP,1980.62,Premium
+867,Manga: WN868 Vol.16,Livres,BD & Manga,Glénat,14.55,Entrée
+868,Samsung Desktop JM521 i5/14GB,Informatique,PC fixes,Samsung,594.24,Premium
+869,Sennheiser Turntable CO754,Audio,Platines vinyles,Sennheiser,432.87,Haut
+870,Blu-ray: OG819,Films & Séries,Blu-ray,Warner,38.91,Entrée
+871,Apple Smartphone RY584 342GB,Téléphonie,Smartphones,Apple,1041.04,Premium
+872,"TCL TV 65"" QLED",TV & Vidéo,Téléviseurs,TCL,3477.01,Premium
+873,School Supply KK669,Papeterie,Fournitures scolaires,Clairefontaine,9.85,Entrée
+874,Book: XF252 (Tech),Livres,Science & Tech,Gallimard,8.17,Entrée
+875,Agenda MN666 2023,Papeterie,Agendas,Bic,7.27,Entrée
+876,Home Accessory OH610,Maison & Cuisine,Accessoires maison,Dyson,467.44,Haut
+877,School Supply BM437,Papeterie,Fournitures scolaires,Stabilo,30.68,Entrée
+878,DVD: XQ880,Films & Séries,DVD,Warner,34.13,Entrée
+879,Anker Smartphone ZZ398 371GB,Téléphonie,Smartphones,Anker,574.74,Premium
+880,Microsoft Controller QJ139,Jeux vidéo,Manettes,Microsoft,219.68,Haut
+881,Box Set: PK226,Films & Séries,Coffrets,StudioCanal,11.03,Entrée
+882,Canon Action Cam JA260 Stabilized,Photo & Caméra,Caméras,Canon,1520.85,Premium
+883,BD: HL556 Tome 5,Livres,BD & Manga,Flammarion,49.98,Entrée
+884,Pop/Rock: GW816,Musique,Pop/Rock,Sony Music,49.43,Entrée
+885,Tefal Cleaning WF223,Maison & Cuisine,Entretien,Tefal,794.92,Premium
+886,DVD: FS457,Films & Séries,DVD,StudioCanal,17.34,Entrée
+887,Game RH277 Edition,Jeux vidéo,Jeux,Sony,107.51,Milieu
+888,Sony TV Box EG830,TV & Vidéo,Streaming & Box TV,Sony,1044.46,Premium
+889,Blu-ray: CB128,Films & Séries,Blu-ray,StudioCanal,73.34,Milieu
+890,Sony Hi-Fi System FB901,Audio,Hi-Fi,Sony,998.3,Premium
+891,Classical: US412,Musique,Classique,Warner,32.96,Entrée
+892,Notebook DE307 A4,Papeterie,Cahiers,Clairefontaine,25.97,Entrée
+893,Vinyl: GW709,Musique,Vinyles,Warner,28.28,Entrée
+894,Razer Gift Card 100€,Jeux vidéo,Cartes prépayées,Razer,587.67,Premium
+895,Xiaomi Case WJ416,Téléphonie,Accessoires,Xiaomi,1166.08,Premium
+896,Samsung Soundbar LP668 Pro,TV & Vidéo,Home cinéma,Samsung,763.7,Premium
+897,Marshall Turntable PJ994,Audio,Platines vinyles,Marshall,1039.0,Premium
+898,Manga: VZ178 Vol.17,Livres,BD & Manga,Albin Michel,51.97,Milieu
+899,TCL Soundbar II155 Plus,TV & Vidéo,Home cinéma,TCL,3443.38,Premium
+900,Fujifilm Camera GW720 APS-C,Photo & Caméra,Appareils photo,Fujifilm,2283.4,Premium
+901,Yamaha Amplifier EX944,Audio,Hi-Fi,Yamaha,443.15,Haut
+902,Dyson Appliance FI605,Maison & Cuisine,Petit électroménager,Dyson,851.31,Premium
+903,Pop/Rock: EE906,Musique,Pop/Rock,Universal,23.15,Entrée
+904,School Supply OB846,Papeterie,Fournitures scolaires,Clairefontaine,28.35,Entrée
+905,Microsoft Controller UN110,Jeux vidéo,Manettes,Microsoft,714.19,Premium
+906,School Supply VT576,Papeterie,Fournitures scolaires,Stabilo,22.76,Entrée
+907,GoPro Tripod BE647,Photo & Caméra,Accessoires photo,GoPro,1680.91,Premium
+908,JBL Turntable CD196,Audio,Platines vinyles,JBL,543.81,Premium
+909,Samsung Refurbished Phone LN311 105GB,Téléphonie,Téléphones reconditionnés,Samsung,1361.42,Premium
+910,Book: VG713 (Art),Livres,Arts & Culture,Glénat,22.98,Entrée
+911,4K UHD: AR750,Films & Séries,4K UHD,Warner,57.6,Milieu
+912,Acer Router VG437 Pro,Informatique,Réseau,Acer,167.8,Milieu
+913,4K UHD: UO794,Films & Séries,4K UHD,Warner,18.34,Entrée
+914,SteelSeries Controller FW436,Jeux vidéo,Manettes,SteelSeries,468.82,Haut
+915,Pen Stabilo OV170,Papeterie,Stylos,Stabilo,5.62,Entrée
+916,Nintendo Gift Card 50€,Jeux vidéo,Cartes prépayées,Nintendo,617.23,Premium
+917,Album: GM704,Musique,CD,EMI,43.97,Entrée
+918,Razer Controller JL483,Jeux vidéo,Manettes,Razer,64.57,Milieu
+919,Jazz: YR194,Musique,Jazz,Sony Music,24.86,Entrée
+920,Agenda VM428 2024,Papeterie,Agendas,Oxford,36.39,Entrée
+921,Philips Cleaning UZ454,Maison & Cuisine,Entretien,Philips,376.27,Haut
+922,Album: BH953,Musique,CD,Universal,13.36,Entrée
+923,BD: FS719 Tome 18,Livres,BD & Manga,Flammarion,48.67,Entrée
+924,Canon Action Cam UG661 Stabilized,Photo & Caméra,Caméras,Canon,377.03,Haut
+925,Sony Gift Card 50€,Jeux vidéo,Cartes prépayées,Sony,232.84,Haut
+926,Home Accessory FX373,Maison & Cuisine,Accessoires maison,Dyson,144.98,Milieu
+927,Microsoft Notebook DT943 i5/18GB,Informatique,PC portables,Microsoft,2180.21,Premium
+928,Bosch Appliance IC645,Maison & Cuisine,Petit électroménager,Bosch,360.81,Haut
+929,Bose Headphones YZ780 Hi-Res,Audio,Casques,Bose,624.71,Premium
+930,Sony Camera VU268 APS-C,Photo & Caméra,Appareils photo,Sony,2189.3,Premium
+931,Samsung Soundbar LJ547 Standard,TV & Vidéo,Home cinéma,Samsung,3478.01,Premium
+932,Asus Tablet KI496 236GB,Informatique,Tablettes,Asus,1256.33,Premium
+933,Book: YK375 (Art),Livres,Arts & Culture,Glénat,24.24,Entrée
+934,Sony Action Cam WI937 4K60,Photo & Caméra,Caméras,Sony,158.14,Milieu
+935,TCL Soundbar PG693 Standard,TV & Vidéo,Home cinéma,TCL,1183.57,Premium
+936,Yamaha Turntable KF133,Audio,Platines vinyles,Yamaha,21.78,Entrée
+937,"Asus Monitor KO761 65"" 4K",Informatique,Moniteurs,Asus,879.29,Premium
+938,Home Accessory FD133,Maison & Cuisine,Accessoires maison,Tefal,885.11,Premium
+939,Asus Desktop RJ148 Ryzen 7/30GB,Informatique,PC fixes,Asus,2058.84,Premium
+940,Classical: QP646,Musique,Classique,Sony Music,19.21,Entrée
+941,Classical: RD390,Musique,Classique,Sony Music,17.73,Entrée
+942,Sennheiser Hi-Fi System YV985,Audio,Hi-Fi,Sennheiser,971.13,Premium
+943,Notebook UO775 A5,Papeterie,Cahiers,Stabilo,32.73,Entrée
+944,Sony Soundbar YN880 Pro,TV & Vidéo,Home cinéma,Sony,2439.1,Premium
+945,Tefal Cleaning CU172,Maison & Cuisine,Entretien,Tefal,122.78,Milieu
+946,Pen Stabilo PC841,Papeterie,Stylos,Stabilo,13.5,Entrée
+947,Box Set: UM178,Films & Séries,Coffrets,Warner,52.27,Milieu
+948,Jazz: UZ621,Musique,Jazz,Warner,46.79,Entrée
+949,"Logitech Monitor XR871 65"" FHD",Informatique,Moniteurs,Logitech,2444.09,Premium
+950,Home Accessory WM264,Maison & Cuisine,Accessoires maison,Philips,516.3,Premium
+951,Notebook MS411 A4,Papeterie,Cahiers,Oxford,21.74,Entrée
+952,Book: RT734 (Tech),Livres,Science & Tech,Glénat,34.9,Entrée
+953,Album: GQ267,Musique,CD,Sony Music,19.59,Entrée
+954,Vinyl: PZ503,Musique,Vinyles,Sony Music,42.36,Entrée
+955,Belkin Smartphone VM443 165GB,Téléphonie,Smartphones,Belkin,1353.07,Premium
+956,LG Projector CP165 Standard,TV & Vidéo,Vidéoprojecteurs,LG,3300.11,Premium
+957,Sony Action Cam MF293 4K60,Photo & Caméra,Caméras,Sony,2660.74,Premium
+958,Asus Desktop BI635 Ryzen 7/17GB,Informatique,PC fixes,Asus,875.54,Premium
+959,Xiaomi Refurbished Phone FV722 206GB,Téléphonie,Téléphones reconditionnés,Xiaomi,1032.54,Premium
+960,Album: PG264,Musique,CD,EMI,12.39,Entrée
+961,Nintendo Gift Card 50€,Jeux vidéo,Cartes prépayées,Nintendo,312.43,Haut
+962,Nintendo Console ND966,Jeux vidéo,Consoles,Nintendo,39.55,Entrée
+963,Yamaha Amplifier HL200,Audio,Hi-Fi,Yamaha,566.42,Premium
+964,Fujifilm SD Card Plus,Photo & Caméra,Accessoires photo,Fujifilm,3351.07,Premium
+965,Huawei Smartphone EI146 348GB,Téléphonie,Smartphones,Huawei,985.02,Premium
+966,Roman: HR861,Livres,Romans,Glénat,6.19,Entrée
+967,Notebook VI897 96p,Papeterie,Cahiers,Bic,23.17,Entrée
+968,Belkin PowerBank Pro,Téléphonie,Accessoires,Belkin,37.05,Entrée
+969,Canon Camera XE713 APS-C,Photo & Caméra,Appareils photo,Canon,2846.19,Premium
+970,Manual: AG889,Livres,Scolaire,Gallimard,54.56,Milieu
+971,Bose Headphones WL684 ANC,Audio,Casques,Bose,1178.12,Premium
+972,Razer Console SL803,Jeux vidéo,Consoles,Razer,33.41,Entrée
+973,Book: AH662 (Art),Livres,Arts & Culture,Flammarion,58.12,Milieu
+974,Manga: OU626 Vol.19,Livres,BD & Manga,Glénat,52.8,Milieu
+975,"Panasonic TV 75"" 4K",TV & Vidéo,Téléviseurs,Panasonic,2309.4,Premium
+976,Sony Turntable KX877,Audio,Platines vinyles,Sony,930.95,Premium
+977,Anker Charger Standard,Téléphonie,Accessoires,Anker,1170.08,Premium
+978,Marshall Turntable LX530,Audio,Platines vinyles,Marshall,1116.83,Premium
+979,Samsung TV Box ZL626,TV & Vidéo,Streaming & Box TV,Samsung,1780.82,Premium
+980,Microsoft Tablet DG621 253GB,Informatique,Tablettes,Microsoft,2387.13,Premium
+981,Sony Controller AJ988,Jeux vidéo,Manettes,Sony,42.27,Entrée
+982,Sennheiser Speaker WA247 BT 5.2,Audio,Enceintes Bluetooth,Sennheiser,379.66,Haut
+983,Agenda LO872 2024,Papeterie,Agendas,Stabilo,2.95,Entrée
+984,Album: YU420,Musique,CD,Sony Music,7.14,Entrée
+985,Agenda FK447 2023,Papeterie,Agendas,Clairefontaine,39.01,Entrée
+986,Home Accessory LU672,Maison & Cuisine,Accessoires maison,Dyson,318.92,Haut
+987,Manga: BN598 Vol.11,Livres,BD & Manga,Glénat,26.98,Entrée
+988,Moulinex Appliance GN769,Maison & Cuisine,Petit électroménager,Moulinex,205.54,Haut
+989,Nikon Camera KS962 APS-C,Photo & Caméra,Appareils photo,Nikon,1135.35,Premium
+990,School Supply SJ583,Papeterie,Fournitures scolaires,Clairefontaine,36.7,Entrée
+994,Yamaha QE164,Audio,Smartphones,Yamaha,970.18,Premium
+998,Nintendo QC929,Jeux vidéo,Stylos,Nintendo,39.35,Entrée
+1000,Huawei KS667,Téléphonie,Tablettes,Huawei,1450.77,Premium

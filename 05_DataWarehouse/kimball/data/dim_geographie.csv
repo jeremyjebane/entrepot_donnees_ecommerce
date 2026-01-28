@@ -1,0 +1,9 @@
+geo_id,ville,code_pays,pays,region
+1,Lyon,FR,France,Europe Ouest
+2,Paris,FR,France,Europe Ouest
+3,Brussels,BE,Belgium,Europe Ouest
+4,London,UK,United Kingdom,Europe Ouest
+5,Madrid,ES,Spain,Europe Sud
+6,Rome,IT,Italy,Europe Sud
+7,Lisbon,PT,Portugal,Europe Sud
+8,Berlin,DE,Germany,Europe Centrale

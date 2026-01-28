@@ -1,0 +1,55 @@
+categorie_id,nom_categorie,sous_categorie
+1,Livres,Science & Tech
+2,Musique,CD
+3,Films & Séries,4K UHD
+4,Photo & Caméra,Appareils photo
+5,Maison & Cuisine,Cuisine
+6,Musique,Vinyles
+7,Papeterie,Cahiers
+8,Photo & Caméra,Accessoires photo
+9,Audio,Platines vinyles
+10,Films & Séries,Blu-ray
+11,Jeux vidéo,Jeux
+12,TV & Vidéo,Streaming & Box TV
+13,Audio,Enceintes Bluetooth
+14,Papeterie,Fournitures scolaires
+15,Papeterie,Stylos
+16,Jeux vidéo,Cartes prépayées
+17,TV & Vidéo,Vidéoprojecteurs
+18,Maison & Cuisine,Entretien
+19,Audio,Hi-Fi
+20,Papeterie,Agendas
+21,Informatique,Moniteurs
+22,Audio,Casques
+23,Jeux vidéo,Consoles
+24,Informatique,Stockage
+25,Téléphonie,Téléphones reconditionnés
+26,Livres,Arts & Culture
+27,Informatique,Tablettes
+28,Photo & Caméra,Caméras
+29,Musique,Pop/Rock
+30,Films & Séries,DVD
+31,Téléphonie,Accessoires
+32,Jeux vidéo,Manettes
+33,Films & Séries,Coffrets
+34,TV & Vidéo,Home cinéma
+35,Téléphonie,Smartphones
+36,Musique,Classique
+37,Livres,Scolaire
+38,Informatique,Réseau
+39,TV & Vidéo,Téléviseurs
+40,Téléphonie,Objets connectés
+41,Informatique,PC portables
+42,Livres,Romans
+43,Photo & Caméra,Objectifs
+44,Informatique,Périphériques
+45,Livres,BD & Manga
+46,Maison & Cuisine,Petit électroménager
+47,Informatique,PC fixes
+48,Maison & Cuisine,Accessoires maison
+49,Musique,Jazz
+50,Audio,Smartphones
+51,,
+52,,Objectifs
+53,Jeux vidéo,Stylos
+54,Téléphonie,Tablettes
